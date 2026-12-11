@@ -1,0 +1,2 @@
+srg_1296_407_118_132/000001.g6 degree 407 inside cells {np.int64(3): 432} same layer {np.int64(0): 44928, np.int64(9): 16848} different layers {np.int64(3): 124416}
+srg_1296_444_144_156/000001.g6 degree 444 inside cells {np.int64(0): 432} same layer {np.int64(9): 22464, np.int64(0): 39312} different layers {np.int64(3): 124416}

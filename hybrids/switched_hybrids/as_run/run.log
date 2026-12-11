@@ -1,0 +1,65 @@
+source k518_001 counts {}
+source k518_002 counts {}
+source k518_003 counts {}
+mixed_518_001 k518_004 432 [216, 216, 432, 432]
+mixed_518_002 k518_004 432 [216, 216, 432, 432]
+source k518_004 counts {518: 2}
+source k518_005 counts {518: 2}
+source k518_006 counts {518: 2}
+source k518_007 counts {518: 2}
+source k518_008 counts {518: 2}
+source k518_009 counts {518: 2}
+source k518_010 counts {518: 2}
+source k555_001 counts {518: 2}
+source k555_002 counts {518: 2}
+source k555_003 counts {518: 2}
+source k555_004 counts {518: 2}
+source k555_005 counts {518: 2}
+source k555_006 counts {518: 2}
+source k555_007 counts {518: 2}
+source k555_008 counts {518: 2}
+source k555_009 counts {518: 2}
+source k555_010 counts {518: 2}
+source k555_011 counts {518: 2}
+source k555_012 counts {518: 2}
+mixed_555_001 k555_013 864 [144, 288, 288, 288, 288]
+source k555_013 counts {518: 2, 555: 1}
+mixed_555_002 k555_014 864 [144, 288, 288, 288, 288]
+source k555_014 counts {518: 2, 555: 2}
+mixed_555_003 k555_015 864 [144, 288, 288, 288, 288]
+source k555_015 counts {518: 2, 555: 3}
+mixed_555_004 k555_016 864 [144, 288, 288, 288, 288]
+source k555_016 counts {518: 2, 555: 4}
+source k555_017 counts {518: 2, 555: 4}
+source k555_018 counts {518: 2, 555: 4}
+source k555_019 counts {518: 2, 555: 4}
+source k555_020 counts {518: 2, 555: 4}
+source k555_021 counts {518: 2, 555: 4}
+source k555_022 counts {518: 2, 555: 4}
+source k555_023 counts {518: 2, 555: 4}
+source k592_001 counts {518: 2, 555: 4}
+source k592_002 counts {518: 2, 555: 4}
+source quarter_001 counts {518: 2, 555: 4}
+source quarter_002 counts {518: 2, 555: 4}
+source quarter_003 counts {518: 2, 555: 4}
+source quarter_004 counts {518: 2, 555: 4}
+source quarter_005 counts {518: 2, 555: 4}
+source quarter_006 counts {518: 2, 555: 4}
+mixed_518_003 quarter_007 648 [108, 216, 324, 648]
+mixed_518_004 quarter_007 648 [108, 216, 324, 648]
+source quarter_007 counts {518: 4, 555: 4}
+mixed_518_005 quarter_008 648 [108, 216, 324, 648]
+mixed_518_006 quarter_008 648 [108, 216, 324, 648]
+source quarter_008 counts {518: 6, 555: 4}
+source quarter_009 counts {518: 6, 555: 4}
+source quarter_010 counts {518: 6, 555: 4}
+source quarter_011 counts {518: 6, 555: 4}
+source quarter_012 counts {518: 6, 555: 4}
+source quarter_013 counts {518: 6, 555: 4}
+source quarter_014 counts {518: 6, 555: 4}
+source quarter_015 counts {518: 6, 555: 4}
+source quarter_016 counts {518: 6, 555: 4}
+source quarter_017 counts {518: 6, 555: 4}
+source quarter_018 counts {518: 6, 555: 4}
+source quarter_019 counts {518: 6, 555: 4}
+source quarter_020 counts {518: 6, 555: 4}

@@ -1,0 +1,465 @@
+[
+  {
+    "graph": "switch_518_001",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "d12edea3b2104ffd47b9f44cb5d608019099024cf6e93c760bfc7230404dbf43"
+  },
+  {
+    "graph": "switch_518_002",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "2d184060107df6200010238255008e65d74070991cb48e9f7687992bf1347e37"
+  },
+  {
+    "graph": "switch_518_003",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "4c2c4ac55f1e3740943034d53e49bc08089b1c70dfe94aa8c3e7f3886d70c32a"
+  },
+  {
+    "graph": "switch_518_004",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "dab649094394dd8cd0976ec85f475276386be49d85b1fb680a5277c4fd34b995"
+  },
+  {
+    "graph": "switch_518_005",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "fc6b3a890d31f723e7cbefd2a91ab117f26f923149ef21b0882685fd5cec173f"
+  },
+  {
+    "graph": "switch_518_006",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "cd8672ba8c26a97246f1d13c1324871983ca78846a8275222d7ebb973309a196"
+  },
+  {
+    "graph": "switch_518_007",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "4e18d9bea946bc8eb7ae7e165560ac3f3326afd9fcf654b0e7f93f58e22776d3"
+  },
+  {
+    "graph": "switch_518_008",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "88eccd6f941b5f054fb52c38dfde523b52149383f808ef80b1117e7b58f9d596"
+  },
+  {
+    "graph": "switch_518_009",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "ac13e873d66e54da5c5cdc6c96df466a9f86e48dcdca09e4536aa215770bd93e"
+  },
+  {
+    "graph": "switch_518_010",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "8ae1de3a3d3e34d2291ceae7f18ddb4e98dab9cdbcd321ec925c2fe075d0d70c"
+  },
+  {
+    "graph": "switch_518_011",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "1a10ef83accbd770124a448eec6b3b60ac3217ab76102286f1b4346eb8011c0f"
+  },
+  {
+    "graph": "switch_518_012",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "6bb349477fa18b42e69d7cf0475ec30b983d433d87005c13e7c8cb8ad40fc8b8"
+  },
+  {
+    "graph": "switch_518_013",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "cefa300db876b719e9faafbcda4f7dd46fd61ffe27acc6dd1f2bfc52d0cb7ee2"
+  },
+  {
+    "graph": "switch_518_014",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "dcd174f79434332b17828396e31e559861d43e4663aab130a4626673466465be"
+  },
+  {
+    "graph": "switch_518_015",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "0adeb94450da302eae27125641f8baa184d26ae24b1a7e6f8bc444421d94f627"
+  },
+  {
+    "graph": "switch_518_016",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "5467b333914f29a12fc98f43a9c5c1cac89df44c28f97c5219dba813256682fc"
+  },
+  {
+    "graph": "switch_518_017",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "17679a222c9493d8cf0d113925127f04f13c5881909c5f4e877964b94a36082f"
+  },
+  {
+    "graph": "switch_518_018",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "03b32c8dab054d870f388c48fefd133f59d66bc2b61387366f5c99ec41f3e329"
+  },
+  {
+    "graph": "switch_518_019",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "2f95c8f4e684ef413818cd014873601e2e0afb12f749e16143e53df00166a4b9"
+  },
+  {
+    "graph": "switch_518_020",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "b88f2ff386333f41891758912312218c59af97a57c7725fb575ba3e717a3c830"
+  },
+  {
+    "graph": "switch_518_021",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "5dc29ca97719709857e9c9b0115af50c1d4b3e9b7ece73d7038ea81f9da0fd21"
+  },
+  {
+    "graph": "switch_518_022",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "950a005239f2b46552b6200674bc427567553c23827ae484d4bb1711358b03a0"
+  },
+  {
+    "graph": "switch_518_023",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "af2170eba99299ebf6e1e2ccad1c3e2d5af98214ca31fa58e018bdce24ada684"
+  },
+  {
+    "graph": "switch_518_024",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "30a040b6d136169a94ea7086f4e7096a05967305a3b854fb6ec5c2e0f5a0321d"
+  },
+  {
+    "graph": "switch_518_025",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "b72cda6cb581e7e2314d498622939e9bd72fbac637a378a49bb9e50cbcacea7a"
+  },
+  {
+    "graph": "switch_518_026",
+    "degree": 518,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "cdab4715a325bc00c68d6f9f4e16e349e5d8e734726791911e8a3abf2152740a"
+  },
+  {
+    "graph": "switch_555_027",
+    "degree": 555,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "2e039cbcd80306bc8841a0d171e1b03cc992690c206fd830b30c3f1e451b35e2"
+  },
+  {
+    "graph": "switch_555_028",
+    "degree": 555,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "480700ef9cf3852694f0f149fddc8866939ef8182a7ee5a7cccf171c5a1ecaba"
+  },
+  {
+    "graph": "switch_555_029",
+    "degree": 555,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "e33df4a030a1b82851cf0ae85f7ef23253087c9bc21f4cd2a4666b53b5986eaa"
+  },
+  {
+    "graph": "switch_555_030",
+    "degree": 555,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "27832c60a40332e2dbdef793e646434f2a02c7234216ff4a857722f1d9bee0ad"
+  },
+  {
+    "graph": "switch_555_031",
+    "degree": 555,
+    "order": 2592,
+    "orbit_sizes": [
+      432,
+      864
+    ],
+    "certificate": "fb560b632af365ac7cf9bf9d67a2f98c2e14bddadee88860ef02781802cda618"
+  },
+  {
+    "graph": "plane_518_01",
+    "degree": 518,
+    "order": 1728,
+    "orbit_sizes": [
+      144,
+      576,
+      576
+    ],
+    "certificate": "4361ddae6e6841fd56e7a876f56d3d3fab9709f624bd93c99409c71f65fdb63d"
+  },
+  {
+    "graph": "plane_518_02",
+    "degree": 518,
+    "order": 864,
+    "orbit_sizes": [
+      144,
+      288,
+      288,
+      288,
+      288
+    ],
+    "certificate": "f3aac3a5b80196bcf7542e060d93ed86f40daea165b215b7f045b8a288f6a368"
+  },
+  {
+    "graph": "plane_518_04",
+    "degree": 518,
+    "order": 864,
+    "orbit_sizes": [
+      144,
+      288,
+      288,
+      288,
+      288
+    ],
+    "certificate": "cdef101a2e0c764b1e63cd51a91facb75cf4be191372d4e5021d6e30c12f86f5"
+  },
+  {
+    "graph": "plane_518_05",
+    "degree": 518,
+    "order": 432,
+    "orbit_sizes": [
+      144,
+      144,
+      144,
+      144,
+      144,
+      144,
+      144,
+      144,
+      144
+    ],
+    "certificate": "8f29e6748b3a3268c883512f51677645c9029e40a8feed84550149b9c8ae7045"
+  },
+  {
+    "graph": "plane_518_06",
+    "degree": 518,
+    "order": 432,
+    "orbit_sizes": [
+      144,
+      144,
+      144,
+      144,
+      144,
+      144,
+      144,
+      144,
+      144
+    ],
+    "certificate": "58c051854ff6ca15506e84204bd16ed06deec4d4cf665351c3a80f9085bc4077"
+  },
+  {
+    "graph": "plane_518_07",
+    "degree": 518,
+    "order": 432,
+    "orbit_sizes": [
+      144,
+      144,
+      144,
+      144,
+      144,
+      144,
+      144,
+      144,
+      144
+    ],
+    "certificate": "b0a2b8b72a743a274e2e8b038f930b2317050ae90cac2b8ff4f7e4cf4d69812e"
+  },
+  {
+    "graph": "plane_518_08",
+    "degree": 518,
+    "order": 1728,
+    "orbit_sizes": [
+      144,
+      576,
+      576
+    ],
+    "certificate": "bed9feb0877e47a084da88cfbc7bb2f429ef97cea88453a9cbd6d7e4841b509e"
+  },
+  {
+    "graph": "plane_518_09",
+    "degree": 518,
+    "order": 864,
+    "orbit_sizes": [
+      144,
+      288,
+      288,
+      288,
+      288
+    ],
+    "certificate": "773ea7925d1cc97d718c7a6a1d7d79a390253aa19cb27447b0b1438fa6e1fbde"
+  },
+  {
+    "graph": "plane_518_10",
+    "degree": 518,
+    "order": 864,
+    "orbit_sizes": [
+      144,
+      288,
+      288,
+      288,
+      288
+    ],
+    "certificate": "f49772138b9bb4fcb02e3bcad22c52c9e108e687b0ae8abdb3709d7cac46d3ac"
+  },
+  {
+    "graph": "plane_518_11",
+    "degree": 518,
+    "order": 1728,
+    "orbit_sizes": [
+      144,
+      576,
+      576
+    ],
+    "certificate": "0be2e3842e7dcf265f7dab5f7267a29b629d0bbcbf15388723c4ad85a50903f5"
+  },
+  {
+    "graph": "plane_518_13",
+    "degree": 518,
+    "order": 432,
+    "orbit_sizes": [
+      144,
+      144,
+      144,
+      144,
+      144,
+      144,
+      144,
+      144,
+      144
+    ],
+    "certificate": "c075644eb189516fb9c190c61fd1a7be9fce343c7d30686685866b71e3c3f29f"
+  }
+]

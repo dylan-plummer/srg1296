@@ -99,3 +99,29 @@ Unless noted, programs are plain Python 3. Those marked † need numpy, igraph, 
 | 168 PDSs in SmallGroup(1296, 3609/3608/1881/3050), each Cayley graph isomorphic to the stated X.i | `family/nl15/fourteen/check168.py` † | `family/nl15/fourteen/check168.log` |
 | Proposition 2.6 (local graphs of D, D* cospectral) on all 47 pairs; local graphs non-isomorphic | `family/nl15/fourteen/local_cospec.py`, `local_iso.py` † | `family/nl15/fourteen/cospec14.log`, `cospec15.log`, `localiso14.log`, `localiso15.log` |
 | clique numbers of X.3–X.14 | `family/nl15/fourteen/cliques14.py` † | `family/nl15/fourteen/cliques.log` |
+
+## Graphs X.15–X.50 and the coset-replacement graphs (added 11 December 2026)
+
+| claim | program | output |
+|---|---|---|
+| the 105 graphs of the release are srg, have 105 distinct canonical forms (91 new), with \|Aut\| and vertex orbits as stated (36 vertex-transitive at 555; 55 hybrids with ≥ 2 orbits) | `family/nl15/fifty/verify105.py` † | `family/nl15/fifty/verify105.log` |
+| X.1–X.50: field connection sets, 25 dual pairs, 600 PDSs in four groups | `family/nl15/fifty/stage2.py` † | `family/nl15/fifty/stage2.log` |
+| ring types of X.1–X.50 within L3–L7 | `family/nl15/fifty/rings50.py` | printed |
+| Proposition 2.6 on the 18 new pairs, local non-isomorphism | `family/nl15/fifty/local_iso.py` † | `family/nl15/fifty/localiso50.log`, `cospec50.log` |
+| connection sets X.15–X.50 (all pairs), graph6, Kovaľ's verifier | `build_from_logs.py`, `verify_srg.py` | `family/verification_new_graphs.log` |
+| hybrids: all pairs from graph6 | `hybrids/aligned_hybrids/verify.py`, `hybrids/minimal518/verify.py` | `hybrids/*/audit.log`, `family/verification_new_graphs.log` |
+| clique numbers of X.15–X.50 | `family/nl15/fourteen/cliques14.py` (same code) † | `family/nl15/fifty/cliques.log` |
+
+## Fiber switches of IX, X and of the coset-replacement graphs (added 11 December 2026)
+
+| claim | program | output |
+|---|---|---|
+| 42 switches of IX/X (37 at 518, 5 at 555): U A U rebuilt from the repo donors equals each graph6 file, srg identity, donor is the stated IX.n/X.n, \|Aut\| and orbits, distinct from each other and from the 225 graphs of degrees 518/555/592 already here (incl. the 33 switched 592 graphs) | `switching/nl14_nl15/independent_check.py` † | `switching/nl14_nl15/independent_check.log` |
+| IX.18: all 512 unions of cosets of B admissible, exactly 14 classes | `switching/nl14_nl15/plane512.py` † | `switching/nl14_nl15/plane512.log` |
+| 42 switches: all pairs from graph6, 4-clique counts | `switching/nl14_nl15/verify_archive.py` | `switching/nl14_nl15/verify_archive.log` |
+| 10 switched coset-replacement graphs: rebuilt from `hybrids/`, srg identity, \|Aut\| and orbits, distinct from all 267 other graphs | `hybrids/switched_hybrids/independent_check.py` † | `hybrids/switched_hybrids/independent_check.log` |
+| 10 switched coset-replacement graphs: all pairs from graph6 | `hybrids/switched_hybrids/verify.py` | `hybrids/switched_hybrids/verify.log` |
+| Kovaľ's verifier on all 107 non-vertex-transitive graphs at 518/555/592 (55 + 42 + 10) | `switching/nl14_nl15/koval_check.py` | `switching/nl14_nl15/koval_verification.jsonl` |
+| the two NL16 coset-replacement graphs are not among the 33 switched 592 graphs | `switching/nl14_nl15/independent_check.py` † | `switching/nl14_nl15/independent_check.log` ("known graphs 225 distinct 225") |
+| clique sizes through each vertex orbit of the 12 coset-replacement graphs with differing values (Section 3.4) | `hybrids/orbit_cliques.py` † | `hybrids/orbit_cliques.log` |
+| Golubyatnikov's NL11/NL12 graphs are layered blow-ups (3 layers, cells of size 3, perfect matchings across layers; Section "Open questions") | `family/layered/golubyatnikov_layers.py` † (run on his files `000001.g6`) | `family/layered/golubyatnikov_layers.log` |

@@ -1,0 +1,4 @@
+line 19 0x9e53b1d6a4 [46656, 42336] pairs 72900
+normalizers 36 18 keys [(0, 1), (0, 2), (0, 3), (1, 4)]
+paired group 324 generators 6
+orbits 676 sizes Counter({108: 674, 54: 2})

@@ -1,0 +1,1639 @@
+[
+  {
+    "folder": "switched",
+    "histogram": {
+      "1332340": 864,
+      "1332966": 432
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_001",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class18",
+    "normal": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "negative": [
+      3,
+      6,
+      7,
+      12,
+      14
+    ],
+    "q4": [
+      1332966,
+      1332340
+    ],
+    "sha256": "86a4fd7f6fc097620fb3f5bd41d0963b0866e773b00aa43ec24e0140f28fa66a"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1330918": 432,
+      "1331580": 864
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_002",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class18",
+    "normal": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "negative": [
+      3,
+      6,
+      7,
+      12,
+      14
+    ],
+    "q4": [
+      1330918,
+      1331580
+    ],
+    "sha256": "0b3aa02b08e2ca7fe09fd89d4191a598369ddbb8cf2284a3c17532a6758d4ccd"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1330154": 864,
+      "1330298": 432
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_003",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class20",
+    "normal": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "negative": [
+      5,
+      7,
+      9,
+      10,
+      14,
+      15
+    ],
+    "q4": [
+      1330298,
+      1330154
+    ],
+    "sha256": "e37cee702ba356d0bf2a70966077225ea3fe18bee176c0dd6bb7dc991c0b7417"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1330334": 864,
+      "1330562": 432
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_004",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class20",
+    "normal": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "negative": [
+      5,
+      7,
+      9,
+      10,
+      14,
+      15
+    ],
+    "q4": [
+      1330562,
+      1330334
+    ],
+    "sha256": "79a2806724892620222aaf7936ffe6d0882bd20a9ec18d3be99b73e06e7667eb"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1330916": 864,
+      "1330958": 432
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_005",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class21",
+    "normal": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "negative": [
+      7,
+      9,
+      14
+    ],
+    "q4": [
+      1330958,
+      1330916
+    ],
+    "sha256": "7fbbd4555501324122a430bca125c44599583b2fbe166548904b50b12361183b"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1329836": 864,
+      "1330190": 432
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_006",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class21",
+    "normal": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "negative": [
+      7,
+      9,
+      14
+    ],
+    "q4": [
+      1330190,
+      1329836
+    ],
+    "sha256": "6e06c9df556646077bc864287be5d0d7a773f090a39d1efa314bde4be4022ae4"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1329890": 432,
+      "1331270": 864
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_007",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class22",
+    "normal": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "negative": [
+      3,
+      5,
+      6,
+      7,
+      10,
+      13
+    ],
+    "q4": [
+      1329890,
+      1331270
+    ],
+    "sha256": "d05d8b87fe6a04c3a3b24b29376a8175b7bfc4d3daeb2a73657f45a4e88fde38"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1331490": 432,
+      "1332670": 864
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_008",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class26",
+    "normal": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "negative": [
+      3,
+      7,
+      11,
+      15
+    ],
+    "q4": [
+      1331490,
+      1332670
+    ],
+    "sha256": "a6f826d9b85fd7ecbd441d74a7de6a27c3cae9b163facf0994ab51bcf8cad4bd"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1330958": 864,
+      "1331186": 432
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_009",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class30",
+    "normal": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "negative": [
+      5,
+      6,
+      10,
+      11,
+      13,
+      15
+    ],
+    "q4": [
+      1331186,
+      1330958
+    ],
+    "sha256": "9c1793ca9e136ce88d84492ddd0baae9cb6cd56cf829ba6b4f3f34542763b88b"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1330490": 864,
+      "1330634": 432
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_010",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class30",
+    "normal": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "negative": [
+      5,
+      6,
+      10,
+      11,
+      13,
+      15
+    ],
+    "q4": [
+      1330634,
+      1330490
+    ],
+    "sha256": "3da6618458c1d2416cb9a3c79b6fae5227f88e30f8edfb1f9a196ccca008cfa4"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1331564": 864,
+      "1331630": 432
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_011",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class36",
+    "normal": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "negative": [
+      5,
+      10,
+      15
+    ],
+    "q4": [
+      1331630,
+      1331564
+    ],
+    "sha256": "2dff828ea6ed8aef30b13f854073307de26b42de75583aca20e20f9227b9a24d"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1331246": 432,
+      "1331396": 864
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_012",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class36",
+    "normal": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "negative": [
+      5,
+      10,
+      15
+    ],
+    "q4": [
+      1331246,
+      1331396
+    ],
+    "sha256": "e47d9caf8e286574c4b4250699364a31c26805d9a843a587588377c969d9ebef"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1333526": 432,
+      "1333676": 864
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_013",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class38",
+    "normal": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "negative": [
+      3,
+      7,
+      11,
+      15
+    ],
+    "q4": [
+      1333526,
+      1333676
+    ],
+    "sha256": "9cd593c44a76f3f8afaa66a19bb7c47eb70f465ebc14541cc6ced44a7899f828"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1329680": 864,
+      "1329974": 432
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_014",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class41",
+    "normal": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "negative": [
+      5,
+      10,
+      15
+    ],
+    "q4": [
+      1329974,
+      1329680
+    ],
+    "sha256": "763e27bbfc5eb2412b3bb6c026dd26930aef0152c6bb5f8263170e3b3e2d0cdb"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1329026": 432,
+      "1329770": 864
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_015",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class41",
+    "normal": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "negative": [
+      5,
+      10,
+      15
+    ],
+    "q4": [
+      1329026,
+      1329770
+    ],
+    "sha256": "adf203f6fc9dbebee495fd1aaef8145b97f2c41e1a7070d4c58bcbf1410bee8a"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1331978": 432,
+      "1332458": 864
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_016",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class46",
+    "normal": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "negative": [
+      7,
+      9,
+      14
+    ],
+    "q4": [
+      1331978,
+      1332458
+    ],
+    "sha256": "4ac38506cc99e9b1c3deae321f1e357fe60c400665599f26b20635f5c2801f9a"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1332908": 864,
+      "1333334": 432
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_017",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class46",
+    "normal": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "negative": [
+      7,
+      9,
+      14
+    ],
+    "q4": [
+      1333334,
+      1332908
+    ],
+    "sha256": "46edb96dc15d456d4b2275de05229ed2a161af28500e687c6f3183dbf1b12af2"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1332158": 864,
+      "1332554": 432
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_018",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class49",
+    "normal": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "negative": [
+      6,
+      11,
+      13
+    ],
+    "q4": [
+      1332554,
+      1332158
+    ],
+    "sha256": "572ca68fd8d3fd593c9fd51865653f7c69067c8696604d9158da632d04f75379"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1332650": 432,
+      "1332686": 864
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_019",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class49",
+    "normal": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "negative": [
+      6,
+      11,
+      13
+    ],
+    "q4": [
+      1332650,
+      1332686
+    ],
+    "sha256": "7216530c0b6b08d2502bdccb6eb87daa1cfd94f5eef54e96b46b44fc1e4a780e"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1330610": 432,
+      "1331210": 864
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_020",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class64",
+    "normal": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "negative": [
+      3,
+      7,
+      11,
+      15
+    ],
+    "q4": [
+      1330610,
+      1331210
+    ],
+    "sha256": "4c9c4a77d21022b5a8be2e8633dc97d24029a0cce4192b2a67178febe93c6541"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1328918": 432,
+      "1329560": 864
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_021",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class68",
+    "normal": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "negative": [
+      7,
+      9,
+      14
+    ],
+    "q4": [
+      1328918,
+      1329560
+    ],
+    "sha256": "037bea516c80e5b13fc466a250157214e058e4a3a2dd01f4fb3f80cacd888125"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1329422": 864,
+      "1329482": 432
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_022",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class68",
+    "normal": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "negative": [
+      7,
+      9,
+      14
+    ],
+    "q4": [
+      1329482,
+      1329422
+    ],
+    "sha256": "1b96adca0e3faf4bb2f79cbc0c13e4f49cc2d72cbbfee3a3bd611386227d9680"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1331070": 432,
+      "1331104": 864
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_023",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class69",
+    "normal": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "negative": [
+      6,
+      11,
+      12,
+      14,
+      15
+    ],
+    "q4": [
+      1331070,
+      1331104
+    ],
+    "sha256": "1c18c5ffd5b2a8e1645cd32d35d2e3f3aff86d184682aea37b0dbf97cfcf56a0"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1332186": 432,
+      "1332238": 864
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_024",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class78",
+    "normal": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "negative": [
+      3,
+      5,
+      7,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "q4": [
+      1332186,
+      1332238
+    ],
+    "sha256": "d4a6602f2a9fe4a70478cbdafb0276441e0aaf18abc00caeb47560f4f968a1ce"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1331736": 864,
+      "1331878": 432
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_025",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class78",
+    "normal": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "negative": [
+      3,
+      5,
+      7,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "q4": [
+      1331878,
+      1331736
+    ],
+    "sha256": "80c8eab9ba245edd8d4d8c20b3c6f230ab279dad9d81f43c4ecaf1c8bf383002"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "1329610": 864,
+      "1331418": 432
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "graph": "switch_518_026",
+    "degree": 518,
+    "source": "srg1296_518_202_210_class79",
+    "normal": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "negative": [
+      3,
+      6,
+      7,
+      13,
+      15
+    ],
+    "q4": [
+      1331418,
+      1329610
+    ],
+    "sha256": "616a759f3df9948f5e362d2632972cdf1188e481ca979d5a966c38003ea5a9b0"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "2092497": 864,
+      "2092653": 432
+    },
+    "parameters": [
+      1296,
+      555,
+      234,
+      240
+    ],
+    "graph": "switch_555_027",
+    "degree": 555,
+    "source": "class_009",
+    "normal": [
+      1,
+      2,
+      2,
+      1
+    ],
+    "negative": [
+      7,
+      11,
+      15
+    ],
+    "q4": [
+      2092653,
+      2092497
+    ],
+    "sha256": "20253993c74a9d9d84cab3d520bc032eab493c39a07050799a38dd495df967bc"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "2092797": 864,
+      "2093157": 432
+    },
+    "parameters": [
+      1296,
+      555,
+      234,
+      240
+    ],
+    "graph": "switch_555_028",
+    "degree": 555,
+    "source": "class_010",
+    "normal": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "negative": [
+      5,
+      9,
+      13
+    ],
+    "q4": [
+      2093157,
+      2092797
+    ],
+    "sha256": "232bee07a220140e1e2dddd610708ad8e4f78f2d3b900d4e49ddf8dd5e0ddb10"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "2089893": 432,
+      "2090097": 864
+    },
+    "parameters": [
+      1296,
+      555,
+      234,
+      240
+    ],
+    "graph": "switch_555_029",
+    "degree": 555,
+    "source": "class_017",
+    "normal": [
+      1,
+      2,
+      2,
+      1
+    ],
+    "negative": [
+      5,
+      9,
+      13
+    ],
+    "q4": [
+      2089893,
+      2090097
+    ],
+    "sha256": "dea75373c743ee6b037abb25496809932ec9fe8a67ecf2869a21284aa1e88b67"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "2092569": 864,
+      "2092917": 432
+    },
+    "parameters": [
+      1296,
+      555,
+      234,
+      240
+    ],
+    "graph": "switch_555_030",
+    "degree": 555,
+    "source": "class_035",
+    "normal": [
+      1,
+      2,
+      2,
+      1
+    ],
+    "negative": [
+      5,
+      9,
+      13
+    ],
+    "q4": [
+      2092917,
+      2092569
+    ],
+    "sha256": "14bf2a71135c0379e58d0d29539f9946c972dbc17b6b2a9acb23d926d70b53a0"
+  },
+  {
+    "folder": "switched",
+    "histogram": {
+      "2091921": 432,
+      "2092419": 864
+    },
+    "parameters": [
+      1296,
+      555,
+      234,
+      240
+    ],
+    "graph": "switch_555_031",
+    "degree": 555,
+    "source": "class_036",
+    "normal": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "negative": [
+      5,
+      9,
+      13
+    ],
+    "q4": [
+      2091921,
+      2092419
+    ],
+    "sha256": "73b567e0d29d19f3aecdccbc3729cb2fb71e189adc4ca8311fb4fdae6cb7ebb4"
+  },
+  {
+    "folder": "plane_switches",
+    "histogram": {
+      "1332058": 144,
+      "1331608": 576,
+      "1331684": 576
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "degree": 518,
+    "source": "srg1296_518_202_210_class18",
+    "gauge": 653,
+    "negative": [
+      3,
+      6,
+      7,
+      12,
+      14
+    ],
+    "subgroup": [
+      0,
+      9,
+      18,
+      27,
+      36,
+      45,
+      54,
+      63,
+      72
+    ],
+    "mask": 1,
+    "equivalent_masks": [
+      1
+    ],
+    "masks_count": 18,
+    "certificate": "4361ddae6e6841fd56e7a876f56d3d3fab9709f624bd93c99409c71f65fdb63d",
+    "automorphisms": 1728,
+    "q4": {
+      "1332058": 144,
+      "1331608": 576,
+      "1331684": 576
+    },
+    "graph": "plane_518_01",
+    "sha256": "059230b0fb9a1d98e210bd86104e626ad7d05f4d36e96bf32d3faccabcfb8f5f"
+  },
+  {
+    "folder": "plane_switches",
+    "histogram": {
+      "1332284": 288,
+      "1331742": 144,
+      "1331986": 288,
+      "1331770": 288,
+      "1332110": 288
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "degree": 518,
+    "source": "srg1296_518_202_210_class18",
+    "gauge": 653,
+    "negative": [
+      3,
+      6,
+      7,
+      12,
+      14
+    ],
+    "subgroup": [
+      0,
+      9,
+      18,
+      27,
+      36,
+      45,
+      54,
+      63,
+      72
+    ],
+    "mask": 3,
+    "equivalent_masks": [
+      3,
+      9
+    ],
+    "masks_count": 36,
+    "certificate": "f3aac3a5b80196bcf7542e060d93ed86f40daea165b215b7f045b8a288f6a368",
+    "automorphisms": 864,
+    "q4": {
+      "1332284": 288,
+      "1331742": 144,
+      "1331986": 288,
+      "1331770": 288,
+      "1332110": 288
+    },
+    "graph": "plane_518_02",
+    "sha256": "aa1fc556ebf00c651b74df88e7b901acc9993c78d2ef988b793daa5e183a7bb8"
+  },
+  {
+    "folder": "plane_switches",
+    "histogram": {
+      "1331418": 288,
+      "1331488": 288,
+      "1331818": 576,
+      "1331582": 144
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "degree": 518,
+    "source": "srg1296_518_202_210_class18",
+    "gauge": 653,
+    "negative": [
+      3,
+      6,
+      7,
+      12,
+      14
+    ],
+    "subgroup": [
+      0,
+      9,
+      18,
+      27,
+      36,
+      45,
+      54,
+      63,
+      72
+    ],
+    "mask": 10,
+    "equivalent_masks": [
+      10,
+      12
+    ],
+    "masks_count": 36,
+    "certificate": "cdef101a2e0c764b1e63cd51a91facb75cf4be191372d4e5021d6e30c12f86f5",
+    "automorphisms": 864,
+    "q4": {
+      "1331418": 288,
+      "1331488": 288,
+      "1331818": 576,
+      "1331582": 144
+    },
+    "graph": "plane_518_04",
+    "sha256": "f6b2335e7cd642fa39e87d666fb647429688276d111b769f45fc96e1bfeca0e7"
+  },
+  {
+    "folder": "plane_switches",
+    "histogram": {
+      "1332258": 144,
+      "1331738": 144,
+      "1332096": 144,
+      "1331954": 144,
+      "1331580": 144,
+      "1332004": 144,
+      "1331880": 144,
+      "1332340": 144,
+      "1332176": 144
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "degree": 518,
+    "source": "srg1296_518_202_210_class18",
+    "gauge": 653,
+    "negative": [
+      3,
+      6,
+      7,
+      12,
+      14
+    ],
+    "subgroup": [
+      0,
+      9,
+      18,
+      27,
+      36,
+      45,
+      54,
+      63,
+      72
+    ],
+    "mask": 11,
+    "equivalent_masks": [
+      11,
+      13
+    ],
+    "masks_count": 72,
+    "certificate": "8f29e6748b3a3268c883512f51677645c9029e40a8feed84550149b9c8ae7045",
+    "automorphisms": 432,
+    "q4": {
+      "1332258": 144,
+      "1331738": 144,
+      "1332096": 144,
+      "1331954": 144,
+      "1331580": 144,
+      "1332004": 144,
+      "1331880": 144,
+      "1332340": 144,
+      "1332176": 144
+    },
+    "graph": "plane_518_05",
+    "sha256": "9a343057e1818e180c45433b7984b10b229a3ce982ba19bc3a1738a6428a71ca"
+  },
+  {
+    "folder": "plane_switches",
+    "histogram": {
+      "1331204": 144,
+      "1331810": 288,
+      "1331230": 144,
+      "1331604": 144,
+      "1331508": 144,
+      "1332124": 144,
+      "1331620": 144,
+      "1331836": 144
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "degree": 518,
+    "source": "srg1296_518_202_210_class18",
+    "gauge": 653,
+    "negative": [
+      3,
+      6,
+      7,
+      12,
+      14
+    ],
+    "subgroup": [
+      0,
+      9,
+      18,
+      27,
+      36,
+      45,
+      54,
+      63,
+      72
+    ],
+    "mask": 14,
+    "equivalent_masks": [
+      14,
+      74
+    ],
+    "masks_count": 72,
+    "certificate": "58c051854ff6ca15506e84204bd16ed06deec4d4cf665351c3a80f9085bc4077",
+    "automorphisms": 432,
+    "q4": {
+      "1331204": 144,
+      "1331810": 288,
+      "1331230": 144,
+      "1331604": 144,
+      "1331508": 144,
+      "1332124": 144,
+      "1331620": 144,
+      "1331836": 144
+    },
+    "graph": "plane_518_06",
+    "sha256": "ba6cfa4fe12631d9a1b753d123f86dd86b3516079a5610839275bdc39531b0d0"
+  },
+  {
+    "folder": "plane_switches",
+    "histogram": {
+      "1332592": 144,
+      "1332420": 144,
+      "1332636": 144,
+      "1331624": 144,
+      "1332006": 144,
+      "1331790": 144,
+      "1332426": 144,
+      "1332406": 144,
+      "1332286": 144
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "degree": 518,
+    "source": "srg1296_518_202_210_class18",
+    "gauge": 653,
+    "negative": [
+      3,
+      6,
+      7,
+      12,
+      14
+    ],
+    "subgroup": [
+      0,
+      9,
+      18,
+      27,
+      36,
+      45,
+      54,
+      63,
+      72
+    ],
+    "mask": 15,
+    "equivalent_masks": [
+      15,
+      75
+    ],
+    "masks_count": 72,
+    "certificate": "b0a2b8b72a743a274e2e8b038f930b2317050ae90cac2b8ff4f7e4cf4d69812e",
+    "automorphisms": 432,
+    "q4": {
+      "1332592": 144,
+      "1332420": 144,
+      "1332636": 144,
+      "1331624": 144,
+      "1332006": 144,
+      "1331790": 144,
+      "1332426": 144,
+      "1332406": 144,
+      "1332286": 144
+    },
+    "graph": "plane_518_07",
+    "sha256": "3c6f6eb0250326386e287aab970be4e5d94c5998d073672fe37fb6a66689ab21"
+  },
+  {
+    "folder": "plane_switches",
+    "histogram": {
+      "1332000": 576,
+      "1332306": 576,
+      "1332482": 144
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "degree": 518,
+    "source": "srg1296_518_202_210_class18",
+    "gauge": 653,
+    "negative": [
+      3,
+      6,
+      7,
+      12,
+      14
+    ],
+    "subgroup": [
+      0,
+      9,
+      18,
+      27,
+      36,
+      45,
+      54,
+      63,
+      72
+    ],
+    "mask": 27,
+    "equivalent_masks": [
+      27
+    ],
+    "masks_count": 18,
+    "certificate": "bed9feb0877e47a084da88cfbc7bb2f429ef97cea88453a9cbd6d7e4841b509e",
+    "automorphisms": 1728,
+    "q4": {
+      "1332000": 576,
+      "1332306": 576,
+      "1332482": 144
+    },
+    "graph": "plane_518_08",
+    "sha256": "2b1fe2fea6a6625316c45849e57f892ce4ea735d7b8c83abbedc08d57dc51863"
+  },
+  {
+    "folder": "plane_switches",
+    "histogram": {
+      "1331760": 288,
+      "1331270": 288,
+      "1331744": 288,
+      "1332162": 144,
+      "1332022": 288
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "degree": 518,
+    "source": "srg1296_518_202_210_class18",
+    "gauge": 653,
+    "negative": [
+      3,
+      6,
+      7,
+      12,
+      14
+    ],
+    "subgroup": [
+      0,
+      9,
+      18,
+      27,
+      36,
+      45,
+      54,
+      63,
+      72
+    ],
+    "mask": 29,
+    "equivalent_masks": [
+      29,
+      90
+    ],
+    "masks_count": 36,
+    "certificate": "773ea7925d1cc97d718c7a6a1d7d79a390253aa19cb27447b0b1438fa6e1fbde",
+    "automorphisms": 864,
+    "q4": {
+      "1331760": 288,
+      "1331270": 288,
+      "1331744": 288,
+      "1332162": 144,
+      "1332022": 288
+    },
+    "graph": "plane_518_09",
+    "sha256": "5225cb76c04a2c481e78dfb3577490d2749f5ac1832b6ce58a163f8f6ed55b19"
+  },
+  {
+    "folder": "plane_switches",
+    "histogram": {
+      "1331390": 288,
+      "1332096": 288,
+      "1331648": 288,
+      "1332358": 288,
+      "1331730": 144
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "degree": 518,
+    "source": "srg1296_518_202_210_class18",
+    "gauge": 653,
+    "negative": [
+      3,
+      6,
+      7,
+      12,
+      14
+    ],
+    "subgroup": [
+      0,
+      9,
+      18,
+      27,
+      36,
+      45,
+      54,
+      63,
+      72
+    ],
+    "mask": 30,
+    "equivalent_masks": [
+      30,
+      83
+    ],
+    "masks_count": 36,
+    "certificate": "f49772138b9bb4fcb02e3bcad22c52c9e108e687b0ae8abdb3709d7cac46d3ac",
+    "automorphisms": 864,
+    "q4": {
+      "1331390": 288,
+      "1332096": 288,
+      "1331648": 288,
+      "1332358": 288,
+      "1331730": 144
+    },
+    "graph": "plane_518_10",
+    "sha256": "1e247177d018e70f14bab7a9813974ba1b19160ddd7e5774cc3d8acc55264ffa"
+  },
+  {
+    "folder": "plane_switches",
+    "histogram": {
+      "1330738": 144,
+      "1331648": 576,
+      "1331406": 576
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "degree": 518,
+    "source": "srg1296_518_202_210_class18",
+    "gauge": 653,
+    "negative": [
+      3,
+      6,
+      7,
+      12,
+      14
+    ],
+    "subgroup": [
+      0,
+      9,
+      18,
+      27,
+      36,
+      45,
+      54,
+      63,
+      72
+    ],
+    "mask": 78,
+    "equivalent_masks": [
+      78
+    ],
+    "masks_count": 18,
+    "certificate": "0be2e3842e7dcf265f7dab5f7267a29b629d0bbcbf15388723c4ad85a50903f5",
+    "automorphisms": 1728,
+    "q4": {
+      "1330738": 144,
+      "1331648": 576,
+      "1331406": 576
+    },
+    "graph": "plane_518_11",
+    "sha256": "ba6ace6f798f677a58a8d83ee1374d4fbdd71a74bbf508486b78dca075f627fc"
+  },
+  {
+    "folder": "plane_switches",
+    "histogram": {
+      "1331808": 144,
+      "1331438": 144,
+      "1331192": 144,
+      "1331342": 144,
+      "1330900": 144,
+      "1331910": 144,
+      "1331408": 144,
+      "1331694": 144,
+      "1331454": 144
+    },
+    "parameters": [
+      1296,
+      518,
+      202,
+      210
+    ],
+    "degree": 518,
+    "source": "srg1296_518_202_210_class18",
+    "gauge": 653,
+    "negative": [
+      3,
+      6,
+      7,
+      12,
+      14
+    ],
+    "subgroup": [
+      0,
+      9,
+      18,
+      27,
+      36,
+      45,
+      54,
+      63,
+      72
+    ],
+    "mask": 85,
+    "equivalent_masks": [
+      85,
+      99
+    ],
+    "masks_count": 72,
+    "certificate": "c075644eb189516fb9c190c61fd1a7be9fce343c7d30686685866b71e3c3f29f",
+    "automorphisms": 432,
+    "q4": {
+      "1331808": 144,
+      "1331438": 144,
+      "1331192": 144,
+      "1331342": 144,
+      "1330900": 144,
+      "1331910": 144,
+      "1331408": 144,
+      "1331694": 144,
+      "1331454": 144
+    },
+    "graph": "plane_518_13",
+    "sha256": "d639cb411cad5e4b52da7de72ef727419f3fd51fab82af1af72a9c26a7b2f4bf"
+  }
+]

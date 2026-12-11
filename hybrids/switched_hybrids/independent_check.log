@@ -1,0 +1,11 @@
+mixed_518_001 k518_004 rebuilt True srg True donor_srg True aut (432, [216, 216, 432, 432]) clash None
+mixed_518_002 k518_004 rebuilt True srg True donor_srg True aut (432, [216, 216, 432, 432]) clash None
+mixed_555_001 k555_013 rebuilt True srg True donor_srg True aut (864, [144, 288, 288, 288, 288]) clash None
+mixed_555_002 k555_014 rebuilt True srg True donor_srg True aut (864, [144, 288, 288, 288, 288]) clash None
+mixed_555_003 k555_015 rebuilt True srg True donor_srg True aut (864, [144, 288, 288, 288, 288]) clash None
+mixed_555_004 k555_016 rebuilt True srg True donor_srg True aut (864, [144, 288, 288, 288, 288]) clash None
+mixed_518_003 quarter_007 rebuilt True srg True donor_srg True aut (648, [108, 216, 324, 648]) clash None
+mixed_518_004 quarter_007 rebuilt True srg True donor_srg True aut (648, [108, 216, 324, 648]) clash None
+mixed_518_005 quarter_008 rebuilt True srg True donor_srg True aut (648, [108, 216, 324, 648]) clash None
+mixed_518_006 quarter_008 rebuilt True srg True donor_srg True aut (648, [108, 216, 324, 648]) clash None
+distinct 10 of 10

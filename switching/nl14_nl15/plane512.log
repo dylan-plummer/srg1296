@@ -1,0 +1,3 @@
+admissible 512 of 512
+classes 14 [2, 12, 12, 18, 18, 18, 36, 36, 36, 36, 72, 72, 72, 72]
+classes by first mask: 0=IX.18, 7=switch_518_001, 84=switch_518_002, others = plane_518_* (canonical forms)

@@ -1,0 +1,266 @@
+[
+  {
+    "name": "mixed_518_001",
+    "degree": 518,
+    "donor": "k518_004",
+    "axis": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "gauge": 536,
+    "negative": [
+      7,
+      9,
+      14
+    ],
+    "automorphisms": 432,
+    "orbit_sizes": [
+      216,
+      216,
+      432,
+      432
+    ],
+    "certificate": "3a0fb1b12767acae60a5a0c446e5a5b5ebfea6664c26eb4ab56b5dfa59dc4d9a",
+    "sha256": "836d044b73180817f44f27ef9b3461536d8a20c3fb24c591cdbcb340bbe4f337"
+  },
+  {
+    "name": "mixed_518_002",
+    "degree": 518,
+    "donor": "k518_004",
+    "axis": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "gauge": 536,
+    "negative": [
+      7,
+      9,
+      14
+    ],
+    "automorphisms": 432,
+    "orbit_sizes": [
+      216,
+      216,
+      432,
+      432
+    ],
+    "certificate": "b188cd28f37faa7913e55527dad0bc653faa41cd58d12465392657dbc720c589",
+    "sha256": "c7de469b509cb71333c2fe48abcc9553e3fc1cbddb954dc21ad7110c7a566bc0"
+  },
+  {
+    "name": "mixed_555_001",
+    "degree": 555,
+    "donor": "k555_013",
+    "axis": [
+      1,
+      2,
+      2,
+      1
+    ],
+    "gauge": 1096,
+    "negative": [
+      7,
+      11,
+      15
+    ],
+    "automorphisms": 864,
+    "orbit_sizes": [
+      144,
+      288,
+      288,
+      288,
+      288
+    ],
+    "certificate": "c6fcb8b627d7aa658819f809d01da088238dfb2d37be3ad699bc0e2bcfcc06d0",
+    "sha256": "8ea1dcf5fb5f84b7b7c563c88bfd5d72ebbbc1f4cc732b35aad793629f301075"
+  },
+  {
+    "name": "mixed_555_002",
+    "degree": 555,
+    "donor": "k555_014",
+    "axis": [
+      1,
+      2,
+      2,
+      1
+    ],
+    "gauge": 1096,
+    "negative": [
+      7,
+      11,
+      15
+    ],
+    "automorphisms": 864,
+    "orbit_sizes": [
+      144,
+      288,
+      288,
+      288,
+      288
+    ],
+    "certificate": "a65d1b070073a4015ace77377939e9fce4ee88d648ac8a88ae85308403c69d9f",
+    "sha256": "9f3d825b0052d6d9ec707321fe752a2bcfdde28dbedf94af2ad304e01804af99"
+  },
+  {
+    "name": "mixed_555_003",
+    "degree": 555,
+    "donor": "k555_015",
+    "axis": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "gauge": 274,
+    "negative": [
+      5,
+      9,
+      13
+    ],
+    "automorphisms": 864,
+    "orbit_sizes": [
+      144,
+      288,
+      288,
+      288,
+      288
+    ],
+    "certificate": "d3e3245af618dc1bd36778d1ffc513885bd09394adcba7c13e6b886d683a06db",
+    "sha256": "999270686147ac382fc3368d227f73322a9acc4e81e3f6caa5cb43688cf5194c"
+  },
+  {
+    "name": "mixed_555_004",
+    "degree": 555,
+    "donor": "k555_016",
+    "axis": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "gauge": 274,
+    "negative": [
+      5,
+      9,
+      13
+    ],
+    "automorphisms": 864,
+    "orbit_sizes": [
+      144,
+      288,
+      288,
+      288,
+      288
+    ],
+    "certificate": "59345e490ab3dafd8359d3b0299f44b40d2f5ccd5c99fb7a98ba12c228ed064a",
+    "sha256": "eeb9ec4b7253ddba78bcc408cb73b02a86714fc64dda94ef07f6eb74f9902e42"
+  },
+  {
+    "name": "mixed_518_003",
+    "degree": 518,
+    "donor": "quarter_007",
+    "axis": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "gauge": 536,
+    "negative": [
+      7,
+      9,
+      14
+    ],
+    "automorphisms": 648,
+    "orbit_sizes": [
+      108,
+      216,
+      324,
+      648
+    ],
+    "certificate": "3e32af334d552e44e174c0d04f1cf0ee91dee977d32f3030d027d1c612167a6a",
+    "sha256": "ef12ef49910e912e7cbeb0ba56f1540e56b17c8447a4cb8f442129d0db9645db"
+  },
+  {
+    "name": "mixed_518_004",
+    "degree": 518,
+    "donor": "quarter_007",
+    "axis": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "gauge": 536,
+    "negative": [
+      7,
+      9,
+      14
+    ],
+    "automorphisms": 648,
+    "orbit_sizes": [
+      108,
+      216,
+      324,
+      648
+    ],
+    "certificate": "adf6288a41d5ee40facca2053566f64fc8b46662a052d62d85fb19932c1c0bd4",
+    "sha256": "5d2a44d949e85db531716e17def6aa05f501103eaa66637066a787999125791e"
+  },
+  {
+    "name": "mixed_518_005",
+    "degree": 518,
+    "donor": "quarter_008",
+    "axis": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "gauge": 536,
+    "negative": [
+      7,
+      9,
+      14
+    ],
+    "automorphisms": 648,
+    "orbit_sizes": [
+      108,
+      216,
+      324,
+      648
+    ],
+    "certificate": "d42a99ff1af0772b33f6929f1bb5ad863378a8875a7ca077306e526607dce749",
+    "sha256": "ee7ed961cc2a9a0f426d524f35e56d8d010fcbc185617016232ef3087bb2b288"
+  },
+  {
+    "name": "mixed_518_006",
+    "degree": 518,
+    "donor": "quarter_008",
+    "axis": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "gauge": 536,
+    "negative": [
+      7,
+      9,
+      14
+    ],
+    "automorphisms": 648,
+    "orbit_sizes": [
+      108,
+      216,
+      324,
+      648
+    ],
+    "certificate": "e17f85a49f52c39afcb5cdfc0934deb3a5c8b9f9a7136c5e85a69298c99b7556",
+    "sha256": "199cc68e399feffd19969907fdb9e837c5305efdca363939109bb5a9af0daec0"
+  }
+]

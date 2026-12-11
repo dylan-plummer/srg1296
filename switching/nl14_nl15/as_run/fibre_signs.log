@@ -1,0 +1,3 @@
+518 Counter({'none': 50, 'only hyperplane': 30})
+555 Counter({'only hyperplane': 50})
+592 Counter({'none': 6, 'arbitrary': 1})

@@ -19,21 +19,29 @@ m = 18, 19 from graph I.6 plus two or three free subgroups (Lemma 5.2); m ≥ 20
 | (1296, 525, 216, 210) | LS₁₅(36) | open ("OA(36,15)?") | 2 (IV.1, IV.2) | 12960 each | 12 |
 | (1296, 560, 244, 240) | LS₁₆(36) | open ("OA(36,16)?") | 14 (I.1–I.14) | 103680, 51840 (×3), 25920 (×3), 20736 (×7) | 12–15 |
 | (1296, 518, 202, 210) | NL₁₄(36) | open (Brouwer's table, checked 11 December 2026) | 80 (IX.1–IX.80), the complete ⟨σ, τ⟩ model; also Cayley graphs of SmallGroup(1296, 3321) and (1296, 3061) | 15552 each | 12 (70 graphs), 13 (7), 18 (3) |
-| (1296, 555, 234, 240) | NL₁₅(36) | open (Brouwer's table, checked 11 December 2026) | 14 (X.1–X.14), 7 dual pairs; also Cayley graphs of SmallGroup(1296, 1881) and (1296, 3050) | 7776 each | 12, 16, 18 |
+| (1296, 555, 234, 240) | NL₁₅(36) | open (Brouwer's table, checked 11 December 2026) | 50 (X.1–X.50), 25 dual pairs; also Cayley graphs of SmallGroup(1296, 1881) and (1296, 3050) | 7776 each | 12, 16, 18 |
 | (1296, 592, 268, 272) | NL₁₆(36) | open | 7 (II.1–II.7) | 20736 each | 12 or 13 |
 | (1296, 595, 274, 272) | LS₁₇(36) | realized independently by Kovaľ, by graphs that are not vertex-transitive | 4 (III.1–III.4) | 20736 each | 24 |
 
 Their complements are also realized.
 
-- All 129 graphs are vertex-transitive Cayley graphs, so their connection sets are abelian partial difference sets.
+- All 165 graphs in `connsets/` are vertex-transitive Cayley graphs, so their connection sets are abelian partial difference sets.
 - None of the Latin-square-type graphs is the graph of an orthogonal array. VII.2 and VII.3 contain one spread of
   Delsarte cliques, but some of their edges lie in no 36-clique.
 - Counts are lower bounds; the searches are not exhaustive.
 - **Two further Cayley graphs with parameters (1296, 595, 274, 272)**, found by A. Kovaľ on 20 October 2026 in the
   same two models as III.1–III.4 and provided by him, are in [`graphs/koval/`](graphs/koval/) (his README included).
   With III.1–III.4 they form six pairwise non-isomorphic vertex-transitive graphs (paper, Remark 4.9).
+- **55 coset-replacement graphs** that are not vertex-transitive (30 at k = 518, 23 at k = 555, 2 at k = 592) are in
+  [`hybrids/`](hybrids/); they come from pairs of our Cayley graphs that agree outside a subgroup (paper, Lemma 3.11 and
+  Corollary 3.12). Switching binary fibers of these gives **10 more** (6 at k = 518, 4 at k = 555), in
+  [`hybrids/switched_hybrids/`](hybrids/switched_hybrids/).
 - **68 graphs that are not vertex-transitive** (1 each at k = 385, 420 and 33 each at k = 560, 592) come from a
-  switching of the binary fibers of our Cayley graphs; see [`switching/`](switching/) and Section 6.4 of the paper.
+  switching of the binary fibers of our Cayley graphs; see [`switching/`](switching/) and Section 3.4 of the paper.
+  The same switching of the graphs IX and X gives **42 more** (37 at k = 518, 5 at k = 555), in
+  [`switching/nl14_nl15/`](switching/nl14_nl15/).
+- Altogether at least 73, 32 and 35 pairwise non-isomorphic graphs that are not vertex-transitive with parameters
+  NL₁₄(36), NL₁₅(36) and NL₁₆(36), besides the 80, 50 and 7 Cayley graphs.
   They were found by GPT 6.2 Astra (OpenAI) after an audit of the paper.
 - **25 spread completions with parameters (1296, 595, 274, 272)**: exactly 25 classes contain a spanning copy of one of
   I.1–I.14 (Lemma 6.4: spanning LS₁₇ ⊃ LS₁₆ ⇔ partition into 36-cocliques). Three are abelian Cayley graphs, one is a
@@ -44,9 +52,9 @@ Their complements are also realized.
 
 **Shared structure** (Section 5 of the paper, `family/`):
 - a forced binary skeleton (planes, ovoids, grids in PG(3,2), by m mod 8);
-- a local alphabet of nine ring-set types for all 129 graphs;
+- a local alphabet of nine ring-set types for all 165 Cayley graphs;
 - cospectral local graphs: for any LS/NL-type PDS, the local graphs at 0 of Cay(G, D) and Cay(G, D*) are cospectral
-  (paper, Proposition 2.6); for IX and X this gives 47 pairs of cospectral non-isomorphic graphs;
+  (paper, Proposition 2.6); for IX and X this gives 65 pairs of cospectral non-isomorphic graphs;
 - two symmetry types: order 5 for m = 13–16, order 3 for m = 11, 12;
 - links by duality and by spreads, e.g. LS₁₁ + one spread = LS₁₂.
 
@@ -78,7 +86,7 @@ For graphs I–VI, D is a union of orbits of a small group of field multiplicati
   34,560 PDSs in 80 normalizer orbits, forming 40 dual pairs, all with \|Aut\| = 15552. Each is also a Cayley graph of
   SmallGroup(1296, 3608), (1296, 3321) and (1296, 3061), which are non-abelian (1,040 PDSs in four groups, all verified). SmallGroup(1296, 3608) is the generalized dihedral group of an index-2 subgroup of G, so every Cayley graph of G is also a Cayley graph of it (paper, Remark 4.7); the other groups are specific.
 - Graphs X.1, X.2, srg(1296, 555, 234, 240) = NL₁₅(36) (Construction 3.8, [`family/nl15/`](family/nl15/)): D is invariant
-  under π = (A₂, A₃) of order 3, whose binary part fixes a plane, and under −1. ⟨π, −1⟩ ≅ C₆ is the full stabilizer in Aut(G). Further completions of the same search give X.3–X.14 (7 dual pairs in all),
+  under π = (A₂, A₃) of order 3, whose binary part fixes a plane, and under −1. ⟨π, −1⟩ ≅ C₆ is the full stabilizer in Aut(G). The complete census of the same search gives X.1–X.50 (25 dual pairs; [`family/nl15/fifty/`](family/nl15/fifty/)),
   each also a Cayley graph of SmallGroup(1296, 3608), (1296, 1881) and (1296, 3050) ([`family/nl15/fourteen/`](family/nl15/fourteen/)).
 
 The paper prints the connection sets of I.1, II.1, III.1, IV.1, V.1, VI.1, VII.1, VIII.1, IX.1 and X.1 (Constructions 3.1–3.8).
@@ -98,15 +106,16 @@ Structure (Section 6 of the paper; the fiber structure and the order-five family
 
 | path | content |
 |---|---|
-| `connsets/` | one connection set per isomorphism class (129 files: I.1–I.14, II.1–II.7, III.1–III.4, IV.1–IV.2, V.1–V.2, VI.1, VII.1–VII.3, VIII.1–VIII.2, IX.1–IX.80, X.1–X.14) |
-| `graphs/` | the 129 graphs in graph6 format, built by `build_from_logs.py` |
+| `connsets/` | one connection set per isomorphism class (165 files: I.1–I.14, II.1–II.7, III.1–III.4, IV.1–IV.2, V.1–V.2, VI.1, VII.1–VII.3, VIII.1–VIII.2, IX.1–IX.80, X.1–X.50) |
+| `graphs/` | the 165 Cayley graphs in graph6 format, built by `build_from_logs.py` |
 | `srg1296_*_classes.g6` | the same graphs collected per parameter set; line n is class n |
+| `hybrids/` | 55 non-vertex-transitive graphs from coset replacement (paper, Corollary 3.12): 30 at k = 518, 23 at k = 555, 2 at k = 592; and in `switched_hybrids/` 10 fiber switches of them (6 at k = 518, 4 at k = 555); manifests and standard-library verifiers |
 | `build_from_logs.py` | standalone builder and exhaustive verifier for any file in `connsets/` (plain Python 3, no packages) |
 | `paper/` | LaTeX source (`srg1296.tex`, `refs.bib`), compiled PDF, figures |
 | `paper/check_constructions.py` | rebuilds Constructions 3.1–3.8 exactly as printed and verifies them (plain Python 3; output in `check_constructions.out`) |
 | `paper/make_figures.py` | regenerates `paper/figures/rings.pdf` (Figure 3) from `connsets/` (numpy, matplotlib) |
 | `paper/make_fig_orthogonality.py` | regenerates `paper/figures/orthogonality.pdf` (Figure 4(b)) from `paper/checks/spread_lattice.json` |
-| `paper/make_fig_family.py` | regenerates `paper/figures/zero_rings.pdf` (Figure 1: the zero ring for m = 11, …, 17) from `connsets/` (numpy, matplotlib) |
+| `paper/make_fig_family.py` | regenerates `paper/figures/zero_rings.pdf` (Figure 1: the zero ring for LS_m(36), m = 11, …, 17, and NL_m(36), m = 14, 15, 16) from `connsets/` (numpy, matplotlib) |
 | `paper/checks/` | computations behind the paper's claims: exact clique numbers (`clique_numbers.py`, output in `clique_numbers.out`), stabilizers and the known-construction checks (`known_constructions.py`), spread structure (`spread_structure.py`, `third_spread.py`), and the independent check of Propositions 5.2 and 5.3 (`spread_lattice.py`: all subgroups of order 36, every orthogonal set via the character criterion, and the Bush-type Hadamard matrices; output in `spread_lattice.out` and `.json`) |
 | `family/` | Sections 2.3–5 of the paper: the structure theorem, the order-five family, duals, imports of graphs IV–VII, the fiber-join code as run, the LS₁₁/LS₁₂ searches; see `family/README.md` |
 | `CHECKS.md`, `verify_all.sh` | every claim of the paper with the program and output that support it; a script that reruns them all |
@@ -124,7 +133,7 @@ python3 paper/check_constructions.py                                       # Con
 
 Both programs use plain Python 3 with no packages and no code shared with the search. They build Cay(G, D) with
 their own arithmetic in F₁₆ and F₈₁, then check D = −D, 0 ∉ D, the degree, and the common-neighbor count for all
-839,160 vertex pairs. All 129 graphs were also checked with Kovaľ's independent verifier (`verify_srg.py` in the
+839,160 vertex pairs. All 165 Cayley graphs were also checked with Kovaľ's independent verifier (`verify_srg.py` in the
 data of his paper *New strongly regular graphs on open parameter sets of Brouwer's table*,
 doi:10.5281/zenodo.23210829). Isomorphism classes and automorphism groups were computed with nauty (pynauty) and
 bliss (igraph). Graphs IV.1–VIII.1 were also verified in their original (Z/6)⁴ coordinates (`family/fibre_join_as_run/`).

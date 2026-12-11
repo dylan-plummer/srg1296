@@ -121,3 +121,42 @@ srg(1296,555,234,240) from connsets/srg1296_555_234_240_class12.txt: VERIFIED
 srg(1296,555,234,240) from connsets/srg1296_555_234_240_class13.txt: VERIFIED
 srg(1296,555,234,240) from connsets/srg1296_555_234_240_class14.txt: VERIFIED
 srg1296_555_234_240_classes.g6: 14/14 OK   (Kovaľ verify_srg.py, 2026-12-11)
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class15.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class16.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class17.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class18.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class19.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class20.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class21.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class22.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class23.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class24.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class25.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class26.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class27.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class28.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class29.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class30.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class31.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class32.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class33.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class34.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class35.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class36.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class37.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class38.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class39.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class40.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class41.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class42.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class43.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class44.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class45.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class46.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class47.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class48.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class49.txt: VERIFIED
+srg(1296,555,234,240) from connsets/srg1296_555_234_240_class50.txt: VERIFIED
+srg1296_555_234_240_classes.g6: 50/50 OK   (Kovaľ verify_srg.py, 2026-12-11)
+hybrids/aligned_hybrids: graphs 35 distinct vertex histogram multisets 35 pair counts 29370600   (verify.py, 2026-12-11)
+hybrids/minimal518: graphs 20 distinct vertex histogram multisets 20 pair counts 16783200   (verify.py, 2026-12-11)

@@ -1,0 +1,72 @@
+{
+  "mixed_518_001": {
+    "id": [
+      432,
+      774
+    ],
+    "description": "C2 x C2 x C2 x ((C3 x C3 x C3) : C2)"
+  },
+  "mixed_518_002": {
+    "id": [
+      432,
+      774
+    ],
+    "description": "C2 x C2 x C2 x ((C3 x C3 x C3) : C2)"
+  },
+  "mixed_555_001": {
+    "id": [
+      864,
+      4026
+    ],
+    "description": "C2 x C2 x (((C2 x C2) : ((C3 x C3) : C3)) : C2)"
+  },
+  "mixed_555_002": {
+    "id": [
+      864,
+      4026
+    ],
+    "description": "C2 x C2 x (((C2 x C2) : ((C3 x C3) : C3)) : C2)"
+  },
+  "mixed_555_003": {
+    "id": [
+      864,
+      4026
+    ],
+    "description": "C2 x C2 x (((C2 x C2) : ((C3 x C3) : C3)) : C2)"
+  },
+  "mixed_555_004": {
+    "id": [
+      864,
+      4026
+    ],
+    "description": "C2 x C2 x (((C2 x C2) : ((C3 x C3) : C3)) : C2)"
+  },
+  "mixed_518_003": {
+    "id": [
+      648,
+      594
+    ],
+    "description": "(C3 x ((C2 x C2) : ((C3 x C3) : C3))) : C2"
+  },
+  "mixed_518_004": {
+    "id": [
+      648,
+      594
+    ],
+    "description": "(C3 x ((C2 x C2) : ((C3 x C3) : C3))) : C2"
+  },
+  "mixed_518_005": {
+    "id": [
+      648,
+      594
+    ],
+    "description": "(C3 x ((C2 x C2) : ((C3 x C3) : C3))) : C2"
+  },
+  "mixed_518_006": {
+    "id": [
+      648,
+      594
+    ],
+    "description": "(C3 x ((C2 x C2) : ((C3 x C3) : C3))) : C2"
+  }
+}
