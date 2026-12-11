@@ -7,7 +7,7 @@ with point stabilizer ⟨π, −1⟩. Fourteen is a lower bound.
 The connection sets are `connsets/srg1296_555_234_240_class1.txt` to `class14.txt`. X.1 and X.2 are identical to
 Construction 3.8 and its dual.
 
-Each graph is also a Cayley graph of non-abelian groups. Counting connection sets up to automorphisms of the group, each
+Each graph is also a Cayley graph of non-abelian groups. SmallGroup(1296, 3608) is the generalized dihedral group of an index-2 subgroup of G, so every Cayley graph of G is also a Cayley graph of it (paper, Remark 4.7); the other groups are specific. Counting connection sets up to automorphisms of the group, each
 graph has: 1 in SmallGroup(1296, 3609) = C6⁴, 7 in SmallGroup(1296, 3608), 3 in SmallGroup(1296, 1881) and 1 in
 SmallGroup(1296, 3050). That is 168 sets in total, listed in `pds.csv` as 0-based indices into GAP's
 `Elements(SmallGroup(1296, gid))`.

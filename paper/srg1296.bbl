@@ -1,4 +1,4 @@
-\begin{thebibliography}{22}
+\begin{thebibliography}{24}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -66,6 +66,12 @@ Jonathan Jedwab and Shuxing Li.
 \newblock Packings of partial difference sets.
 \newblock \emph{Combinatorial Theory}, 1:\penalty0 Paper No. 18, 2021.
 \newblock arXiv:2012.00979.
+
+\bibitem[Junttila and Kaski(2026)]{bliss}
+Tommi Junttila and Petteri Kaski.
+\newblock bliss: a tool for computing automorphism groups and canonical
+  labelings of graphs.
+\newblock \url{https://users.aalto.fi/~tjunttil/bliss/}, 2026.
 
 \bibitem[Kova{\v{l}}(2026{\natexlab{a}})]{KovalMultiOrbit}
 Anton Kova{\v{l}}.
@@ -144,5 +150,10 @@ John~B. Polhill.
   nonelementary abelian 2-groups and 3-groups.
 \newblock \emph{Des. Codes Cryptogr.}, 46\penalty0 (3):\penalty0 365--377,
   2008.
+
+\bibitem[{The GAP~Group}(2026)]{GAP}
+{The GAP~Group}.
+\newblock {GAP} -- {G}roups, {A}lgorithms, and {P}rogramming.
+\newblock \url{https://www.gap-system.org}, 2026.
 
 \end{thebibliography}

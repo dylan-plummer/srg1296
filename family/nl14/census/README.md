@@ -4,7 +4,7 @@ This directory supports Proposition 4.5. Completing the order-12 model of Constr
 with parameters (1296, 518, 202, 210). They fall into 80 orbits under the normalizer, which has order 5184 and acts with
 orbits of size 432. The 80 Cayley graphs IX.1–IX.80 are pairwise non-isomorphic. Each has |Aut| = 15552, and the graphs
 form 40 dual pairs. Each graph is also a Cayley graph of SmallGroup(1296, n) with the following numbers of connection
-sets (1,040 sets in total):
+sets (1,040 sets in total). SmallGroup(1296, 3608) is the generalized dihedral group of an index-2 subgroup of G, so every Cayley graph of G is also a Cayley graph of it (paper, Remark 4.7); the other groups are specific.
 
 | SmallGroup(1296, n) | structure | sets per graph |
 |---|---|---|

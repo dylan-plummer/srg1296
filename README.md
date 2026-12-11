@@ -1,6 +1,6 @@
-# Strongly regular graphs on 1296 vertices for every Latin square parameter set
+# Strongly regular graphs on 1296 vertices of Latin and negative Latin square type
 
-Code and data for the paper *Strongly regular graphs on 1296 vertices for every Latin square parameter set*
+Code and data for the paper *Strongly regular graphs on 1296 vertices of Latin and negative Latin square type*
 (Dylan Plummer, draft, November 2026), in `paper/`.
 
 ## Results
@@ -18,8 +18,8 @@ m = 18, 19 from graph I.6 plus two or three free subgroups (Lemma 5.2); m ≥ 20
 | (1296, 490, 190, 182) | LS₁₄(36) | open ("OA(36,14)?") | 2 (V.1, V.2) | 12960 each | 18, 12 |
 | (1296, 525, 216, 210) | LS₁₅(36) | open ("OA(36,15)?") | 2 (IV.1, IV.2) | 12960 each | 12 |
 | (1296, 560, 244, 240) | LS₁₆(36) | open ("OA(36,16)?") | 14 (I.1–I.14) | 103680, 51840 (×3), 25920 (×3), 20736 (×7) | 12–15 |
-| (1296, 518, 202, 210) | NL₁₄(36) | open (Brouwer's table, checked 11 December 2026) | 80 (IX.1–IX.80), the complete ⟨σ, τ⟩ model; also Cayley graphs of three non-abelian groups | 15552 each | 12 (70 graphs), 13 (7), 18 (3) |
-| (1296, 555, 234, 240) | NL₁₅(36) | open (Brouwer's table, checked 11 December 2026) | 14 (X.1–X.14), 7 dual pairs; also Cayley graphs of three non-abelian groups | 7776 each | 12, 16, 18 |
+| (1296, 518, 202, 210) | NL₁₄(36) | open (Brouwer's table, checked 11 December 2026) | 80 (IX.1–IX.80), the complete ⟨σ, τ⟩ model; also Cayley graphs of SmallGroup(1296, 3321) and (1296, 3061) | 15552 each | 12 (70 graphs), 13 (7), 18 (3) |
+| (1296, 555, 234, 240) | NL₁₅(36) | open (Brouwer's table, checked 11 December 2026) | 14 (X.1–X.14), 7 dual pairs; also Cayley graphs of SmallGroup(1296, 1881) and (1296, 3050) | 7776 each | 12, 16, 18 |
 | (1296, 592, 268, 272) | NL₁₆(36) | open | 7 (II.1–II.7) | 20736 each | 12 or 13 |
 | (1296, 595, 274, 272) | LS₁₇(36) | realized independently by Kovaľ, by graphs that are not vertex-transitive | 4 (III.1–III.4) | 20736 each | 24 |
 
@@ -76,7 +76,7 @@ For graphs I–VI, D is a union of orbits of a small group of field multiplicati
 - The duals I.11–I.14, II.5–II.7, IV.2, V.2, VIII.2 and IX.2 are the sets D* of Proposition 2.5.
 - Graphs IX.1–IX.80 (Proposition 4.5, [`family/nl14/census/`](family/nl14/census/)) are all NL₁₄(36) graphs in the model ⟨σ, τ⟩:
   34,560 PDSs in 80 normalizer orbits, forming 40 dual pairs, all with \|Aut\| = 15552. Each is also a Cayley graph of
-  SmallGroup(1296, 3608), (1296, 3321) and (1296, 3061), which are non-abelian (1,040 PDSs in four groups, all verified).
+  SmallGroup(1296, 3608), (1296, 3321) and (1296, 3061), which are non-abelian (1,040 PDSs in four groups, all verified). SmallGroup(1296, 3608) is the generalized dihedral group of an index-2 subgroup of G, so every Cayley graph of G is also a Cayley graph of it (paper, Remark 4.7); the other groups are specific.
 - Graphs X.1, X.2, srg(1296, 555, 234, 240) = NL₁₅(36) (Construction 3.8, [`family/nl15/`](family/nl15/)): D is invariant
   under π = (A₂, A₃) of order 3, whose binary part fixes a plane, and under −1. ⟨π, −1⟩ ≅ C₆ is the full stabilizer in Aut(G). Further completions of the same search give X.3–X.14 (7 dual pairs in all),
   each also a Cayley graph of SmallGroup(1296, 3608), (1296, 1881) and (1296, 3050) ([`family/nl15/fourteen/`](family/nl15/fourteen/)).

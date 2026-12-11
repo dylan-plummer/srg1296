@@ -1,5 +1,5 @@
 {
-  "title": "Strongly regular graphs on 1296 vertices for every Latin square parameter set",
+  "title": "Strongly regular graphs on 1296 vertices of Latin and negative Latin square type",
   "upload_type": "publication",
   "publication_type": "preprint",
   "description": "Paper, code and data: every Latin square parameter set LS_m(36), 1 <= m <= 35, is realized by a strongly regular graph on 1296 vertices; the open cases m = 11,...,16 (and vertex-transitive m = 17) as Cayley graphs of Z_2^4 x Z_3^4.",
