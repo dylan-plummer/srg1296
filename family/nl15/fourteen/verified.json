@@ -1,0 +1,128 @@
+[
+  {
+    "graph": "class_001",
+    "dual": "class_002",
+    "sha256": "b43b3f0e458e76b4958f1573a2e8ccfa0330ae10883b67bae7de56c1f1033115",
+    "certificate_sha256": "2b40e879c307ef1d08ddd499f2a0a2b0f3fc096f378e875da3cac2699aab71e4",
+    "common_neighbor_maximum_on_triangle": 117,
+    "automorphisms": 7776,
+    "pairs_checked": 839160
+  },
+  {
+    "graph": "class_002",
+    "dual": "class_001",
+    "sha256": "242c46e8d4732d287ef46a9d4ef90bba9fb224b129fee4cac9e8c497ed6b9388",
+    "certificate_sha256": "490984806fba1343a05c57a496323d493b98fa9814393c31709a6d4b4d44b85d",
+    "common_neighbor_maximum_on_triangle": 115,
+    "automorphisms": 7776,
+    "pairs_checked": 839160
+  },
+  {
+    "graph": "class_003",
+    "dual": "class_004",
+    "sha256": "cd158bf1e0af163c200663c39de2c930477b87b48fd4e2fb539eeeac4717eea4",
+    "certificate_sha256": "c4f8f01245043347e2b030bed447988d2847bda1bce49bcab63ac3bc466ac53a",
+    "common_neighbor_maximum_on_triangle": 117,
+    "automorphisms": 7776,
+    "pairs_checked": 839160
+  },
+  {
+    "graph": "class_004",
+    "dual": "class_003",
+    "sha256": "6c9affb06582132152bafcdbc3f7245d4fa0b57695a4ac3edd768a51a3cfd110",
+    "certificate_sha256": "8490339c211351d785e2f306ba0ef68ba5e49b1e15e068c43c9e89dc16a47e4c",
+    "common_neighbor_maximum_on_triangle": 116,
+    "automorphisms": 7776,
+    "pairs_checked": 839160
+  },
+  {
+    "graph": "class_005",
+    "dual": "class_006",
+    "sha256": "5e114338b6234233e7ea8f9c592e6887ef96467fac5483aec98a0492a871bf2d",
+    "certificate_sha256": "0f5d1441a51f62b6c560dca919c7959bbda58539c707839996ecdcad7a56ef28",
+    "common_neighbor_maximum_on_triangle": 114,
+    "automorphisms": 7776,
+    "pairs_checked": 839160
+  },
+  {
+    "graph": "class_006",
+    "dual": "class_005",
+    "sha256": "f64b1c601ce49fd98085a5eb91e63e710161e153c5861d0af946ec533832623f",
+    "certificate_sha256": "3433bfb8088754969bf8a7b6f71ad74ad871a27388d53822ea09609dc8406051",
+    "common_neighbor_maximum_on_triangle": 112,
+    "automorphisms": 7776,
+    "pairs_checked": 839160
+  },
+  {
+    "graph": "class_007",
+    "dual": "class_008",
+    "sha256": "f6e55583267b1dbe1e7f0f9913d9299843f60727bccdbd10f63cf9eef6eaaed8",
+    "certificate_sha256": "69c795b50d6261638b6521047195e78787714cc075d8573d76e4c79f8ffc1315",
+    "common_neighbor_maximum_on_triangle": 114,
+    "automorphisms": 7776,
+    "pairs_checked": 839160
+  },
+  {
+    "graph": "class_008",
+    "dual": "class_007",
+    "sha256": "3c4ac4b972fc51734041a3b8edce9655879d97ff144ff955481a7e72915797bd",
+    "certificate_sha256": "f45bf0bbaa9b218bd815027b63063cfb8b5012c37012db90f6c5a7e4535cba27",
+    "common_neighbor_maximum_on_triangle": 111,
+    "automorphisms": 7776,
+    "pairs_checked": 839160
+  },
+  {
+    "graph": "class_009",
+    "dual": "class_010",
+    "sha256": "764d92a12d1cd849c12fdc1c7477c00a2b80917b9bf526012ff086824765ff37",
+    "certificate_sha256": "b63b4f61a5fb86f3b2251115507121c3b15d4a4549ef0d62c52838cd300f038d",
+    "common_neighbor_maximum_on_triangle": 135,
+    "automorphisms": 7776,
+    "pairs_checked": 839160
+  },
+  {
+    "graph": "class_010",
+    "dual": "class_009",
+    "sha256": "1af7148e620867b40c592371083da1802153919b209d2b794b4d1725a0daee44",
+    "certificate_sha256": "b2ffdbc8ffa374d3b66d9467da3c1f58a773138c3d621378bfc35c2c074266aa",
+    "common_neighbor_maximum_on_triangle": 110,
+    "automorphisms": 7776,
+    "pairs_checked": 839160
+  },
+  {
+    "graph": "class_011",
+    "dual": "class_012",
+    "sha256": "73fd75a631198bd22f2165d75559aaf271a807d77adf0b0b871299b491f3eed7",
+    "certificate_sha256": "7b48448ab43b1645b0bbd20f0faef8c9ce1512d36b124080691337ef08d03a0c",
+    "common_neighbor_maximum_on_triangle": 135,
+    "automorphisms": 7776,
+    "pairs_checked": 839160
+  },
+  {
+    "graph": "class_012",
+    "dual": "class_011",
+    "sha256": "c721be6b4a0dffdfa6f8331c0b5bc53f960adf3d0bfd1462fa6717316fd38549",
+    "certificate_sha256": "60c732240bbc7a6b876ee539f9614e1a1426fd7b40fbae392ca71d6c9cdc954e",
+    "common_neighbor_maximum_on_triangle": 113,
+    "automorphisms": 7776,
+    "pairs_checked": 839160
+  },
+  {
+    "graph": "class_013",
+    "dual": "class_014",
+    "sha256": "cf6a83a2390de1c7e5afbc8ade780a917ae628e478028f7f23ff4978ef41f624",
+    "certificate_sha256": "918f97f8039a2705e84aa78a975c8085ab18afeaf1f7613b363b6e29e7a06de9",
+    "common_neighbor_maximum_on_triangle": 117,
+    "automorphisms": 7776,
+    "pairs_checked": 839160
+  },
+  {
+    "graph": "class_014",
+    "dual": "class_013",
+    "sha256": "0574ba835943138c5aa7d4a1f48c1fc8e9704783691773c8e4ff39aa3c16acc3",
+    "certificate_sha256": "392d267caca3c66ee158efe595e26fdc5fbdc43f6f29f12e367c2d796b4be956",
+    "common_neighbor_maximum_on_triangle": 111,
+    "automorphisms": 7776,
+    "pairs_checked": 839160
+  }
+]

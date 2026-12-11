@@ -29,7 +29,7 @@ Unless noted, programs are plain Python 3. Those marked † need numpy, igraph, 
 | Table 7 (skeleton), Table 8 (the nine local types L1–L9, with geometric identification of L1, L6, L8), zero-ring spectra, \|S_ψ\| vs \|U_b\|, cospectral zero rings of dual pairs | `family/shared_structure.py` | `family/shared_structure.out` |
 | subgroups of order 36 inside / disjoint from every D (Section 5.4, Proposition 6.2) | `family/spread_inside.py` | `family/spread_inside.out` |
 | Lemma 5.1 (Σc, Σc²); Lemma 5.2 (adding a free subgroup gives a PDS); Lemma 5.3 (spreads commute with duality) | proofs; consistent with `shared_structure.out`, `spread_link.out` | |
-| Theorem 2.7 / Table 1: the binary fiber data of every LS_m(36) PDS, m ≤ 18 (enumeration of all 2¹⁵ sets, geometric identification) | `family/fibre_data.py` | `family/fibre_data.out` |
+| Theorem 2.8 / Table 1: the binary fiber data of every LS_m(36) PDS, m ≤ 18 (enumeration of all 2¹⁵ sets, geometric identification) | `family/fibre_data.py` | `family/fibre_data.out` |
 | Proposition 5.4: trace identities in the ρ-model; Gauss periods of index 8; NL_g(9) unions; ring sizes | `family/family_theory.py` | `family/family_theory.out` |
 | Theorem 5.5, m = 5, 6: ρ-invariant PDSs exist | `family/rho_cpsat.py` †, `family/low_range/exhaustive_low.py` † | `family/low_range/*.txt` (verified by `build_from_logs.py`) |
 | Theorem 5.5, m = 7: none exists (exhaustive) | `family/low_range/exhaustive_low.py 7 0,4 0` † | `family/low_range/exhaustive_m7.out` |
@@ -88,3 +88,14 @@ Unless noted, programs are plain Python 3. Those marked † need numpy, igraph, 
 | U0 is a plane minus 0, S1 is the complement of a plane; GAP-indexed sets in SmallGroup(1296,3609); ω = 18, 12 | `family/nl15/extra15.py` † | `family/nl15/extra15.out` |
 | connection sets (all pairs); graph6 files | `build_from_logs.py`; Kovaľ's `verify_srg.py` | `family/verification_new_graphs.log` |
 | construction as run: seeds, standard-library rebuild, nauty audit, GAP difference count | `family/nl15/build.py`, `audit.py`, `to_gap.g` | `family/nl15/verify.log`, `audit.json`, `gap_check.log` |
+
+## Graphs X.3–X.14 and cospectral local graphs (added 11 December 2026)
+
+| claim | program | output |
+|---|---|---|
+| X.1–X.14: srg, \|Aut\| = 7776, 14 canonical forms, 7 dual pairs, ring types L3–L7, T0 sums, \|Stab_mult\| = 2 | `family/nl15/fourteen/check14.py` † | `family/nl15/fourteen/check14.log` |
+| U0 plane minus 0, S1 complement of a plane, \|T0\| = 42 for all 14 (trace pairing) | inline check, same code as `family/nl15/extra15.py` | `family/nl15/fourteen/README.md` |
+| connection sets X.3–X.14 (all pairs); graph6 | `build_from_logs.py`; Kovaľ's `verify_srg.py` | `family/verification_new_graphs.log` |
+| 168 PDSs in SmallGroup(1296, 3609/3608/1881/3050), each Cayley graph isomorphic to the stated X.i | `family/nl15/fourteen/check168.py` † | `family/nl15/fourteen/check168.log` |
+| Proposition 2.6 (local graphs of D, D* cospectral) on all 47 pairs; local graphs non-isomorphic | `family/nl15/fourteen/local_cospec.py`, `local_iso.py` † | `family/nl15/fourteen/cospec14.log`, `cospec15.log`, `localiso14.log`, `localiso15.log` |
+| clique numbers of X.3–X.14 | `family/nl15/fourteen/cliques14.py` † | `family/nl15/fourteen/cliques.log` |

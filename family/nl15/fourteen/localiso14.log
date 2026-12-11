@@ -1,0 +1,43 @@
+/mnt/jinstore/JinLab02/dmp131/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-pxnezavt because there was an issue with the default path (/mnt/jinstore/JinLab02/dmp131/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+1 2 non-isomorphic |Aut| local: 12 12
+3 40 non-isomorphic |Aut| local: 12 12
+4 65 non-isomorphic |Aut| local: 12 12
+5 66 non-isomorphic |Aut| local: 12 12
+6 34 non-isomorphic |Aut| local: 12 12
+7 30 non-isomorphic |Aut| local: 12 12
+8 20 non-isomorphic |Aut| local: 12 12
+9 31 non-isomorphic |Aut| local: 12 12
+10 23 non-isomorphic |Aut| local: 12 12
+11 25 non-isomorphic |Aut| local: 12 12
+12 24 non-isomorphic |Aut| local: 12 12
+13 44 non-isomorphic |Aut| local: 12 12
+14 39 non-isomorphic |Aut| local: 12 12
+15 70 non-isomorphic |Aut| local: 12 12
+16 69 non-isomorphic |Aut| local: 12 12
+17 52 non-isomorphic |Aut| local: 12 12
+18 53 non-isomorphic |Aut| local: 12 12
+19 80 non-isomorphic |Aut| local: 12 12
+21 64 non-isomorphic |Aut| local: 12 12
+22 38 non-isomorphic |Aut| local: 12 12
+26 46 non-isomorphic |Aut| local: 12 12
+27 57 non-isomorphic |Aut| local: 12 12
+28 47 non-isomorphic |Aut| local: 12 12
+29 61 non-isomorphic |Aut| local: 12 12
+32 75 non-isomorphic |Aut| local: 12 12
+33 74 non-isomorphic |Aut| local: 12 12
+35 76 non-isomorphic |Aut| local: 12 12
+36 62 non-isomorphic |Aut| local: 12 12
+37 72 non-isomorphic |Aut| local: 12 12
+41 55 non-isomorphic |Aut| local: 12 12
+42 71 non-isomorphic |Aut| local: 12 12
+43 73 non-isomorphic |Aut| local: 12 12
+45 77 non-isomorphic |Aut| local: 12 12
+48 54 non-isomorphic |Aut| local: 12 12
+49 78 non-isomorphic |Aut| local: 12 12
+50 79 non-isomorphic |Aut| local: 12 12
+51 60 non-isomorphic |Aut| local: 12 12
+56 67 non-isomorphic |Aut| local: 12 12
+58 59 non-isomorphic |Aut| local: 12 12
+63 68 non-isomorphic |Aut| local: 12 12
+pairs with isomorphic local graphs: 0 of 40

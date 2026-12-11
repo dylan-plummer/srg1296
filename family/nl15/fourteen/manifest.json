@@ -1,0 +1,86 @@
+{
+  "2b40e879c307ef1d08ddd499f2a0a2b0f3fc096f378e875da3cac2699aab71e4": {
+    "key": "class_001",
+    "matched_triple": 0,
+    "dual": 0,
+    "automorphisms": 7776
+  },
+  "490984806fba1343a05c57a496323d493b98fa9814393c31709a6d4b4d44b85d": {
+    "key": "class_002",
+    "matched_triple": 0,
+    "dual": 1,
+    "automorphisms": 7776
+  },
+  "c4f8f01245043347e2b030bed447988d2847bda1bce49bcab63ac3bc466ac53a": {
+    "key": "class_003",
+    "matched_triple": 50142,
+    "dual": 0,
+    "automorphisms": 7776
+  },
+  "8490339c211351d785e2f306ba0ef68ba5e49b1e15e068c43c9e89dc16a47e4c": {
+    "key": "class_004",
+    "matched_triple": 50142,
+    "dual": 1,
+    "automorphisms": 7776
+  },
+  "0f5d1441a51f62b6c560dca919c7959bbda58539c707839996ecdcad7a56ef28": {
+    "key": "class_005",
+    "matched_triple": 63160,
+    "dual": 0,
+    "automorphisms": 7776
+  },
+  "3433bfb8088754969bf8a7b6f71ad74ad871a27388d53822ea09609dc8406051": {
+    "key": "class_006",
+    "matched_triple": 63160,
+    "dual": 1,
+    "automorphisms": 7776
+  },
+  "69c795b50d6261638b6521047195e78787714cc075d8573d76e4c79f8ffc1315": {
+    "key": "class_007",
+    "matched_triple": 44657,
+    "dual": 0,
+    "automorphisms": 7776
+  },
+  "f45bf0bbaa9b218bd815027b63063cfb8b5012c37012db90f6c5a7e4535cba27": {
+    "key": "class_008",
+    "matched_triple": 44657,
+    "dual": 1,
+    "automorphisms": 7776
+  },
+  "b63b4f61a5fb86f3b2251115507121c3b15d4a4549ef0d62c52838cd300f038d": {
+    "key": "class_009",
+    "matched_triple": 40622,
+    "dual": 0,
+    "automorphisms": 7776
+  },
+  "b2ffdbc8ffa374d3b66d9467da3c1f58a773138c3d621378bfc35c2c074266aa": {
+    "key": "class_010",
+    "matched_triple": 40622,
+    "dual": 1,
+    "automorphisms": 7776
+  },
+  "7b48448ab43b1645b0bbd20f0faef8c9ce1512d36b124080691337ef08d03a0c": {
+    "key": "class_011",
+    "matched_triple": 30542,
+    "dual": 0,
+    "automorphisms": 7776
+  },
+  "60c732240bbc7a6b876ee539f9614e1a1426fd7b40fbae392ca71d6c9cdc954e": {
+    "key": "class_012",
+    "matched_triple": 30542,
+    "dual": 1,
+    "automorphisms": 7776
+  },
+  "918f97f8039a2705e84aa78a975c8085ab18afeaf1f7613b363b6e29e7a06de9": {
+    "key": "class_013",
+    "matched_triple": 1248,
+    "dual": 0,
+    "automorphisms": 7776
+  },
+  "392d267caca3c66ee158efe595e26fdc5fbdc43f6f29f12e367c2d796b4be956": {
+    "key": "class_014",
+    "matched_triple": 1248,
+    "dual": 1,
+    "automorphisms": 7776
+  }
+}

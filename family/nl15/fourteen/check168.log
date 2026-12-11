@@ -1,0 +1,6 @@
+0 {(3609, True, True): 1}
+50 {(3609, True, True): 5, (3608, True, True): 30, (1881, True, True): 12, (3050, True, True): 4}
+100 {(3609, True, True): 9, (3608, True, True): 60, (1881, True, True): 24, (3050, True, True): 8}
+150 {(3609, True, True): 13, (3608, True, True): 90, (1881, True, True): 36, (3050, True, True): 12}
+FINAL {(3609, True, True): 14, (3608, True, True): 98, (1881, True, True): 42, (3050, True, True): 14} bad: []
+PDS counts per graph (gid -> count), distinct patterns: Counter({((1881, 3), (3050, 1), (3608, 7), (3609, 1)): 14})

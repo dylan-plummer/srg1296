@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """CP-SAT in the model <sigma, -1>, sigma = (a -> alpha^5 a, b -> u(b)), u(v0,v1,v2,v3) = (v0+v2, v1+v3, v2, v3) on coefficient
-vectors of F_81 (the symmetry of graphs VII and VIII), with the binary data forced by Theorem 2.7 fixed: U_0 = union of the
+vectors of F_81 (the symmetry of graphs VII and VIII), with the binary data forced by Theorem 2.8 fixed: U_0 = union of the
 F_4-lines alpha^i F_4^* with i mod 5 in I0, ring sizes |T_a| = odd value on U_0, even value elsewhere.
 usage: sigma_cpsat.py k lam mu seconds I0 odd even      e.g. sigma_cpsat.py 315 90 72 1200 0 27 18"""
 import sys, os, math, time

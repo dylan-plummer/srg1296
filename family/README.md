@@ -11,7 +11,7 @@ See `../CHECKS.md` for the map from claims to programs.
 |---|---|---|
 | `fields.py` | field arithmetic, connset I/O (same conventions as `../build_from_logs.py`) | — |
 | `duality.py` | exact character values via the trace forms; the dual set D* of Proposition 2.5 | — |
-| `fibre_data.py` → `fibre_data.out` | Theorem 2.7 and Table 1: forced S₁, U₀, \|T₀\|, ring sizes for every LS_m(36), m ≤ 18, with geometric identification (planes, ovoids, grids) | — |
+| `fibre_data.py` → `fibre_data.out` | Theorem 2.8 and Table 1: forced S₁, U₀, \|T₀\|, ring sizes for every LS_m(36), m ≤ 18, with geometric identification (planes, ovoids, grids) | — |
 | `family_theory.py` → `family_theory.out` | finite checks in the proof of Proposition 5.4 (ρ-model): trace identities, Gauss periods of index 8, NL_g(9) unions, Walsh sums of μ₅-cosets | — |
 | `import_c5.py`, `import_c3.py` | map the (Z/6)⁴ connection sets of the fiber-join runs to F₁₆ × F₈₁ (IV–VI with R ↦ ρ; VII, VIII with their binary C3 ↦ α⁵) | — |
 | `shared_structure.py` → `shared_structure.out` | Section 5: local types L1–L9 of all ring sets (Table 8) with geometric identification, zero-ring spectra, \|U_b\| and \|S_ψ\| distributions, matching | — |
@@ -41,7 +41,7 @@ See `../CHECKS.md` for the map from claims to programs.
 | VII.1–VII.3 | LS₁₂(36) | 42-set, not a PDS (−3, 6, 15) | complement of a plane | 18 ×3, 27 ×12 | VII.1 self-dual; VII.2 ↔ VII.3 |
 | III.1–III.4 | LS₁₇(36) | 28-set, not a PDS | plane minus 0 (F₄*) | 36 ×12, 45 ×3 | self-dual |
 
-The U₀ column and the ring sizes are those forced by Theorem 2.7 for every Cayley graph on Z₂⁴ × Z₃⁴ with these parameters.
+The U₀ column and the ring sizes are those forced by Theorem 2.8 for every Cayley graph on Z₂⁴ × Z₃⁴ with these parameters.
 
 ## Reproduce
 
@@ -73,7 +73,7 @@ The certificates (`construction.json`, `FOUND455_certificate.json`, `FOUND490_ce
 give the seeds explicitly. The joins used optional restrictions on the positive Walsh patterns, which are not necessary
 conditions, and they stopped at the first solution.
 
-`k420/dual_parity_gate.py` is the first version of Lemma 2.6. It was applied to LS₁₂ and checked on IV–VI; Theorem 2.7
+`k420/dual_parity_gate.py` is the first version of Lemma 2.7. It was applied to LS₁₂ and checked on IV–VI; Theorem 2.8
 supersedes it.
 
 ## Notes on `search_m11_m12/`
@@ -91,7 +91,7 @@ M_LS=11 T0PTS=17 E1=9,0 E2=9,0 python3 lsdiag.py pairs_cls.txt 0 89             
   - Two classes with 1.57·10⁶ triples were rerun with `MAXTRIP=2000000`; their lines appear twice in the log, first as skipped, then completed.
   - Three classes with about 9.9·10⁷ triples each were not run.
 
-By Theorem 2.7, taking S₁ to be the 3×3 grid (the orbit of size 9) is no restriction for LS₁₁; only the symmetry is. VIII.1 was later found in the smaller model ⟨σ⟩.
+By Theorem 2.8, taking S₁ to be the 3×3 grid (the orbit of size 9) is no restriction for LS₁₁; only the symmetry is. VIII.1 was later found in the smaller model ⟨σ⟩.
 
 `test_engine.py` checks the engine's row test on IV.1, V.1, VI.1 and the dual-action plumbing. It reads the (Z/6)⁴
 connection sets from the working tree.

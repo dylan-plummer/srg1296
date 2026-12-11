@@ -1,0 +1,7 @@
+1:2 deg 234/234 cospectral True maxdiff 1.71e-13  local triangle max 117 vs 115
+3:4 deg 234/234 cospectral True maxdiff 1.14e-12  local triangle max 117 vs 116
+5:6 deg 234/234 cospectral True maxdiff 1.99e-13  local triangle max 114 vs 112
+7:8 deg 234/234 cospectral True maxdiff 5.40e-13  local triangle max 114 vs 111
+9:10 deg 234/234 cospectral True maxdiff 3.41e-13  local triangle max 135 vs 110
+11:12 deg 234/234 cospectral True maxdiff 9.59e-14  local triangle max 135 vs 113
+13:14 deg 234/234 cospectral True maxdiff 8.53e-13  local triangle max 117 vs 111
