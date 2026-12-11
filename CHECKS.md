@@ -51,3 +51,40 @@ Unless noted, programs are plain Python 3. Those marked † need numpy, igraph, 
   check in `known_constructions.py`. The product-construction bullet relies on Tables 1.1 and 1.2 of Jedwab–Li,
   Combinatorial Theory 1 (2021) #18.
 - The duality statement of Proposition 2.5 is cited (Delsarte), and is checked on every graph by difference counting.
+
+## Graph IX, NL14(36) (added 11 December 2026)
+
+| claim | program | output |
+|---|---|---|
+| D_IX as found is a (1296,518,202,210) PDS in SmallGroup(1296,3609) (GAP difference count; independent coordinate rebuild) | `family/nl14/v.g`, `family/nl14/chk.py` † | printed; `family/nl14/README.md` |
+| Construction 3.7 as printed gives this PDS and is τ-invariant | `paper/check_constructions.py` | `paper/check_constructions.out` |
+| IX.1, IX.2 connection sets: all 839,160 pairs | `build_from_logs.py` | `family/verification_new_graphs.log` |
+| IX.1, IX.2 graph6: Kovaľ's `verify_srg.py` | (not in this repository) | `family/verification_new_graphs.log` |
+| Stab_Aut(G)(D_IX) = ⟨σ, τ⟩ ≅ C3 ⋊ C4, order 12; τ² = −1, τστ⁻¹ = σ⁻¹ | `family/nl14/stab.g`, `stab2.g`, `dual_and_checks.py` † | `family/nl14/stab_mats.txt`, `dual_and_checks.out` |
+| Table 6 data = the stabilizer-conjugated set | `family/nl14/sigma_coords.py` † | `family/nl14/nl14_sigma.json` |
+| \|Aut\| = 15552 for IX.1 and IX.2; IX.1 ≇ IX.2 (nauty and bliss); ω = 12 for both | `family/nl14/dual_and_checks.py` † | `family/nl14/dual_and_checks.out` |
+| \|Stab_mult(D)\| = 2; FKM cyclotomy gives no set of size 518 | `paper/checks/known_constructions.py` † | `paper/checks/known_constructions.out` |
+| U0 = complement of a grid, S1 = grid (trace pairing), ring sizes 32, 27⁶, 36⁹; ring types L4/L7 (IX.1), L3/L7 (IX.2); T0 is an LS4(9) set, union of four planes meeting in 0 | `family/nl14/trace_checks.py` (plain), `family/nl14/invariants.py` † | `family/nl14/trace_checks.out`, `family/nl14/invariants.out` |
+
+## Graphs IX.3–IX.80: the complete ⟨σ, τ⟩ model (Proposition 4.5, added 11 December 2026)
+
+| claim | program | output |
+|---|---|---|
+| 34,560 invariant PDSs, 80 normalizer orbits of size 432, normalizer of order 5184 (one implementation) | `family/nl14/census/full_join.py`, `normalizer.py`, `check_census.py` † | `family/nl14/census/census.log`, `census_check.log` |
+| all 80 are srg, pairwise non-isomorphic (bliss), \|Aut\| = 15552, 40 dual pairs (none self-dual), binary data, ring types (L3/L4, L6/L7), T0 = four planes, \|Stab_mult\| = 2 | `family/nl14/census/check80.py` † (independent) | `family/nl14/census/check80.log`, `check80.json` |
+| connection sets IX.3–IX.80: all 839,160 pairs; graph6 files | `build_from_logs.py`; Kovaľ's `verify_srg.py` | `family/verification_new_graphs.log` |
+| 1,040 PDSs in SmallGroup(1296, 3609/3608/3321/3061); each Cayley graph is the stated IX.i | `family/nl14/census/tables.g`, `check1040.py` † (independent) | `family/nl14/census/check1040.log` |
+| regular subgroups: 60 in 13 conjugacy classes, so no other groups (one implementation) | `family/nl14/census/carriers.py` † | `family/nl14/census/carriers.log` |
+| clique numbers | `family/nl14/census/cliques80.py` † | `family/nl14/census/cliques.log` |
+| the 80 graphs are separated by the triangle counts (t80, t81) | `family/nl14/census/export_census.py` † | `family/nl14/census/graph_manifest.csv` |
+
+## Graphs X.1, X.2: NL15(36) (Construction 3.8, added 11 December 2026)
+
+| claim | program | output |
+|---|---|---|
+| Construction 3.8 as printed gives a (1296,555,234,240) PDS invariant under π | `paper/check_constructions.py` | `paper/check_constructions.out` |
+| Table 7 = the set found; π-invariance in the paper's coordinates | `family/nl15/table15.py` † | `family/nl15/nl15_table.json` |
+| X.1, X.2: srg, \|Aut\| = 7776, non-isomorphic, dual pair (trace pairing), ring types, T0 sums, \|Stab_mult\| = 2 | `family/nl15/check15.py` † | `family/nl15/check15.out` |
+| U0 is a plane minus 0, S1 is the complement of a plane; GAP-indexed sets in SmallGroup(1296,3609); ω = 18, 12 | `family/nl15/extra15.py` † | `family/nl15/extra15.out` |
+| connection sets (all pairs); graph6 files | `build_from_logs.py`; Kovaľ's `verify_srg.py` | `family/verification_new_graphs.log` |
+| construction as run: seeds, standard-library rebuild, nauty audit, GAP difference count | `family/nl15/build.py`, `audit.py`, `to_gap.g` | `family/nl15/verify.log`, `audit.json`, `gap_check.log` |

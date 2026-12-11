@@ -1,0 +1,1530 @@
+{
+ "1": {
+  "srg": true,
+  "canon": "5b6f66a77fe85c739377405521815aca8dbbac2a24233c4af3f17c85589b027e",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "fac6ab9d4befd4859c414b2d258f7d52814d4db7c127a733813d7a073b1a5bfd",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "2": {
+  "srg": true,
+  "canon": "fac6ab9d4befd4859c414b2d258f7d52814d4db7c127a733813d7a073b1a5bfd",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "5b6f66a77fe85c739377405521815aca8dbbac2a24233c4af3f17c85589b027e",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 2), (1, 3), (2, 1)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "3": {
+  "srg": true,
+  "canon": "67cd9614034ad1e39b5f0fba61ee09b3042acfeaa4d6a466e7a36f50dceb3bf3",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "48caeeed5f1b4708c2361d92c6b10352421097d244636d46c48b05fef903859b",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "4": {
+  "srg": true,
+  "canon": "29e4af2799af9ea7a7d63cb07928cd23a334e54febccbebe3a84e85c625607c7",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "d71f6f985992080495bee942da9f82683273ef7a32d0b50834df804ba92e7e57",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "5": {
+  "srg": true,
+  "canon": "9bae825b49d29c9b0e594043c6d5f6e1ea71dd3ef18f2688a9c1eaa5a70acf06",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "371aaf0b474bc797138cb20c57550c7123f030a9d4b3c8634eca6820a7843d02",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 2), (1, 3), (2, 1)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "6": {
+  "srg": true,
+  "canon": "4ae7d47326c304e89588f67364fc928720fef89485614227524952af6d162608",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "0214d3630afac452a66ca6c7c085ec5cacedbf3221f7525ce8c6eea8d2dd613a",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 2), (1, 3), (2, 1)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "7": {
+  "srg": true,
+  "canon": "34d12dc54b18c0f4613bb5e5285e569edf9ffc8cb95563ea927bef2dd8d3edf3",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "fd03c094d7cd1d47f6dd37f01fb2fba18511d1bd2b5980f72381b584af20fe3e",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 2), (1, 3), (2, 1)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "8": {
+  "srg": true,
+  "canon": "16311927189a3039f5c08a7b97bf6752bd26ade347d971b6292e66c2e9422e06",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "446e1c4310660d0c40c10911a52c135d5795e058675b9b0d8b7f11a38f015b56",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 2), (1, 3), (2, 1)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "9": {
+  "srg": true,
+  "canon": "bd0f65738e9b5e49b5018d0775ca879e6c451f570624819fd01380a28810ed69",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "443faf5e9279b5a2fa2182dbcd61d52e851eb3aa6078773c999cf84a9fb02b7d",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 2), (1, 3), (2, 1)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "10": {
+  "srg": true,
+  "canon": "3979ca4c52237f0c7fec97cb6ee65c0e15ecf74244aeb1b76ccba901c6e1ac08",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "05cf1f16a19708fabf2c7e3c3688f9e81a95924fa43dded988d19fca350c7fba",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 2), (1, 3), (2, 1)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "11": {
+  "srg": true,
+  "canon": "648df4186b3f60549576ee9c82bdb2c262b69820513205043e86db1447e4425a",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "2bf2f36b25ce40fa6aa3fe7d8d0fff12eb7d1b5e8dd7976f4facb5fea7b35a45",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 2), (1, 3), (2, 1)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "12": {
+  "srg": true,
+  "canon": "9c811cb5bc72d04516c13778ae698a808238bffaa532928084213fd4220903e8",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "80775f19e2d2e0f7f1ead595a8fa3c45cee148a01bb692c2d1684524c1b3bd3e",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 2), (1, 3), (2, 1)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "13": {
+  "srg": true,
+  "canon": "8cde971681d15a8e785352b4e3fac8c2f0133e76dc085d5c9aba22e8ab938677",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "5afb56b537d20d2bf7a870f5eb684e3f8f0f10b47334cb59684271d609a9c088",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 2), (1, 3), (2, 1)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "14": {
+  "srg": true,
+  "canon": "59b220bbfd3231e8465da44064126c40759976eee96460d3932fa4b3bf73ad7b",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "813d6daf7faa0e6b5b0fd6a193a3edfc4b3a842ec580e275269ea03c5cf1c5d8",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 2), (1, 3), (2, 1)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "15": {
+  "srg": true,
+  "canon": "1659aca793f310a76b1af44fd30e8d3226405225d7e0e1e2106d769575371786",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "53a4f08b862198c2e2f057778abf58bf35c8010fd0a7806b9cb523dbd8770548",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "16": {
+  "srg": true,
+  "canon": "a92b5b6bdc6dc659f8ebb6353e95418bde939b55b285fed0d9c4130aa7a95fbe",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "8630e9fdf91bc16198b0f88d34d377174da84efa7dd826771f6a5724da4ef3e4",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "17": {
+  "srg": true,
+  "canon": "1a53c43e39a2b5e9b7df1341d4342513eb190e18fd48669a6f1045180b7aca54",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "796914243c692c3434244b0af9081cc6ad15a474e629c9f0c0e14d65cf50c8d6",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-2, 2), (1, 2)))": 3,
+   "(36, False, ((-1, 6), (1, 4)))": 6,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "18": {
+  "srg": true,
+  "canon": "e73ebd9d2db700180ed347d07266c04a893981990e0a62b9a60f83900f0f52e3",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "5fe1b3b327d3b3e632b1ca8bf20856b65257bdf54fd853c3c6aaeb52a02512bf",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "19": {
+  "srg": true,
+  "canon": "fcfe6e5b7b139e981461b04d648642fc3538c75d96a06a179addddb444e64290",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "b3480ac4222bf33d973b5ed45f3f8e0b61634a6b240f1396126513c0650c41d9",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "20": {
+  "srg": true,
+  "canon": "446e1c4310660d0c40c10911a52c135d5795e058675b9b0d8b7f11a38f015b56",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "16311927189a3039f5c08a7b97bf6752bd26ade347d971b6292e66c2e9422e06",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "21": {
+  "srg": true,
+  "canon": "1d0f9ed935d04ae225dcd623300606375c964db7f9c810b98f3a3272fcfac997",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "f089a5ad2cdef92a7b323d1e1531c741ad89f8b7149e0185c402e92471704ab1",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "22": {
+  "srg": true,
+  "canon": "cb0b2d4f6b018d5d352fae8c683038b193bfe6ab2308f570f06286380f863723",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "d7f07aae796229382da67f919e06fa1798f54fece5895b875ebee7edd8a4c7a0",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "23": {
+  "srg": true,
+  "canon": "05cf1f16a19708fabf2c7e3c3688f9e81a95924fa43dded988d19fca350c7fba",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "3979ca4c52237f0c7fec97cb6ee65c0e15ecf74244aeb1b76ccba901c6e1ac08",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "24": {
+  "srg": true,
+  "canon": "80775f19e2d2e0f7f1ead595a8fa3c45cee148a01bb692c2d1684524c1b3bd3e",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "9c811cb5bc72d04516c13778ae698a808238bffaa532928084213fd4220903e8",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "25": {
+  "srg": true,
+  "canon": "2bf2f36b25ce40fa6aa3fe7d8d0fff12eb7d1b5e8dd7976f4facb5fea7b35a45",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "648df4186b3f60549576ee9c82bdb2c262b69820513205043e86db1447e4425a",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "26": {
+  "srg": true,
+  "canon": "182ae06b938e9334945956c51e09366dfdbae0d5a4b5f348ba7cf9d66ef18385",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "9c0a7af0ec8174f68cd00b12b158d5ed7e0898801e2a5b4ca85655978751bd65",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "27": {
+  "srg": true,
+  "canon": "114e5acf305e7b8a8eb6527d136261a84359e699bb9a57e8c17d8f69f99e9886",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "b14d018b927351f4f97174633f626e648d4705b67b9dd5b89c5dfd1429fe584a",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "28": {
+  "srg": true,
+  "canon": "8d6d0e0e8d3b8103339e43185c02eeb91a79c10422044ddd74dd9a292cd889c1",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "f7cd8214d6bce56ff772835cc59c4edbb5f43d1ff1624795fd0ab694bcfcb620",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "29": {
+  "srg": true,
+  "canon": "b3c76cfbda2721e7b705819b859bdbe14f6ee637177ea0d47dac0cd0810245ad",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "4490688eee494faf8a327553634b6bf76836c3155856d1ad7cdb88b0f0b5979c",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "30": {
+  "srg": true,
+  "canon": "fd03c094d7cd1d47f6dd37f01fb2fba18511d1bd2b5980f72381b584af20fe3e",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "34d12dc54b18c0f4613bb5e5285e569edf9ffc8cb95563ea927bef2dd8d3edf3",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "31": {
+  "srg": true,
+  "canon": "443faf5e9279b5a2fa2182dbcd61d52e851eb3aa6078773c999cf84a9fb02b7d",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "bd0f65738e9b5e49b5018d0775ca879e6c451f570624819fd01380a28810ed69",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "32": {
+  "srg": true,
+  "canon": "db6f905c000246daa93eeb4d1dc4dd970a454b6872eab5d3f970270140c1ae30",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "a3c746b17301afe741a163010f734e0a7ab27d659f030e22fd2711cddb009a8e",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "33": {
+  "srg": true,
+  "canon": "aa1fa2b89ca3645dcde5faf5b4e9ebaf99e4652e71944f26d82302a4146821ce",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "764066e089748c6c810759a1caaac5f8e2458d10151044d4f5a6dcbceeb6f637",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-2, 2), (1, 2)))": 3,
+   "(36, False, ((-1, 6), (1, 4)))": 6,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "34": {
+  "srg": true,
+  "canon": "0214d3630afac452a66ca6c7c085ec5cacedbf3221f7525ce8c6eea8d2dd613a",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "4ae7d47326c304e89588f67364fc928720fef89485614227524952af6d162608",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "35": {
+  "srg": true,
+  "canon": "cf27032050c73c87370d3cf565be9818e1266a633bf9eca0c4886dfe80e397ba",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "9fa2229f6822a9c269288dcc5e719e5e2027bc3210fcde189c9497a973cb3c31",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "36": {
+  "srg": true,
+  "canon": "9c75df77c1a22453b445536d9eb3c9e5d68bece2c5c23325c60c19a83665587f",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "04327d67de21e817d892ad816e7b0bcd87577b304f851bd3e70adaad1ec0997d",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "37": {
+  "srg": true,
+  "canon": "cb6a3466a83b83f24b23a8e26a0ee58b4769e8199dbc793a34db925833334f73",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "f522883112812e7d427252f180953b89d96522c08cea70ba1a148a6ea21e7cf7",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "38": {
+  "srg": true,
+  "canon": "d7f07aae796229382da67f919e06fa1798f54fece5895b875ebee7edd8a4c7a0",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "cb0b2d4f6b018d5d352fae8c683038b193bfe6ab2308f570f06286380f863723",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "39": {
+  "srg": true,
+  "canon": "813d6daf7faa0e6b5b0fd6a193a3edfc4b3a842ec580e275269ea03c5cf1c5d8",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "59b220bbfd3231e8465da44064126c40759976eee96460d3932fa4b3bf73ad7b",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "40": {
+  "srg": true,
+  "canon": "48caeeed5f1b4708c2361d92c6b10352421097d244636d46c48b05fef903859b",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "67cd9614034ad1e39b5f0fba61ee09b3042acfeaa4d6a466e7a36f50dceb3bf3",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "41": {
+  "srg": true,
+  "canon": "f28c9f76b9888cf1507e1439be0562abc4f062750dc2b877b53af4b6c532b29b",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "4ef4d1771b28f790571976dfdb22f9c81540722c83c90549b1f9724f620636ef",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "42": {
+  "srg": true,
+  "canon": "6d11f668f1ac1f43b7aa63c8f596013b1a4e5316040cf639fa9667dd0f73eddb",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "02a98c96db763cc753c05b9009d6ddd49e15b6792a524b1005616c95d4bf4e98",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "43": {
+  "srg": true,
+  "canon": "e2a7cf6ee65727d1ecc4f28231eeb8ddd96fe7e9ab14153a62e5108c93aeb379",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "15dd51e745ed8725efc8cd2ff50ba85dd6fc08dc68993c1f83ef7cb974dd9073",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 6,
+   "(27, True, ((-1, 3), (1, 6)))": 6,
+   "(36, False, ((-2, 2), (1, 2)))": 3
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "44": {
+  "srg": true,
+  "canon": "5afb56b537d20d2bf7a870f5eb684e3f8f0f10b47334cb59684271d609a9c088",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "8cde971681d15a8e785352b4e3fac8c2f0133e76dc085d5c9aba22e8ab938677",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "45": {
+  "srg": true,
+  "canon": "932917a756f64da5eb9f511109bcc9bc44f8157a9207b3b7c5ab2eca065a1566",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "ccd34ff7d934c8a649df8feb1d72a40f448ab79baa6168f7751bf5fe8853a6b9",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "46": {
+  "srg": true,
+  "canon": "9c0a7af0ec8174f68cd00b12b158d5ed7e0898801e2a5b4ca85655978751bd65",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "182ae06b938e9334945956c51e09366dfdbae0d5a4b5f348ba7cf9d66ef18385",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 6,
+   "(27, True, ((-1, 3), (1, 6)))": 6,
+   "(36, False, ((-2, 2), (1, 2)))": 3
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "47": {
+  "srg": true,
+  "canon": "f7cd8214d6bce56ff772835cc59c4edbb5f43d1ff1624795fd0ab694bcfcb620",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "8d6d0e0e8d3b8103339e43185c02eeb91a79c10422044ddd74dd9a292cd889c1",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "48": {
+  "srg": true,
+  "canon": "d4abf3e47c6a8b32f4db01a3f486318807023ab9ee64404265eac0710f6e2927",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "8e3b82aeab4097a04b177f5392f85364c2c35f55fbe94f4cd2aba7fe8197b27f",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "49": {
+  "srg": true,
+  "canon": "36867061e5e2965c2483fcaf3ac4182fac6d2dd26435dabe300b69d92b6cdbdf",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "da1b4e6f5ba93e72be8f3928320292e292cb908417475aaf06cdbc86487caf6e",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "50": {
+  "srg": true,
+  "canon": "995b23a82b8fa52eaf28f994fa315f25785d220d97e6ae4d796e9378cb71803c",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "5c90879d113cdc49479ad34b1dc9800a27edfc55534b6891c3206de9dff43d52",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "51": {
+  "srg": true,
+  "canon": "c36ccfa93e639bef83a08236fb9fa23201846b82f5699f80d053b0a1af88ecf6",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "1a676cd723d3d86a42af40defb961f295899f560f71606a16418c42658b9550f",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "52": {
+  "srg": true,
+  "canon": "796914243c692c3434244b0af9081cc6ad15a474e629c9f0c0e14d65cf50c8d6",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "1a53c43e39a2b5e9b7df1341d4342513eb190e18fd48669a6f1045180b7aca54",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "53": {
+  "srg": true,
+  "canon": "5fe1b3b327d3b3e632b1ca8bf20856b65257bdf54fd853c3c6aaeb52a02512bf",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "e73ebd9d2db700180ed347d07266c04a893981990e0a62b9a60f83900f0f52e3",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-2, 2), (1, 2)))": 3,
+   "(36, False, ((-1, 6), (1, 4)))": 6,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "54": {
+  "srg": true,
+  "canon": "8e3b82aeab4097a04b177f5392f85364c2c35f55fbe94f4cd2aba7fe8197b27f",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "d4abf3e47c6a8b32f4db01a3f486318807023ab9ee64404265eac0710f6e2927",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "55": {
+  "srg": true,
+  "canon": "4ef4d1771b28f790571976dfdb22f9c81540722c83c90549b1f9724f620636ef",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "f28c9f76b9888cf1507e1439be0562abc4f062750dc2b877b53af4b6c532b29b",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "56": {
+  "srg": true,
+  "canon": "f6703f46bc2143a2849343210d5372471eef62bf5ac632f62157592aa1d4e556",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "ea2422076e58ced39c830f62e44faaa3b886b4b48dd6e94cc5cb6869a0aa0bca",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "57": {
+  "srg": true,
+  "canon": "b14d018b927351f4f97174633f626e648d4705b67b9dd5b89c5dfd1429fe584a",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "114e5acf305e7b8a8eb6527d136261a84359e699bb9a57e8c17d8f69f99e9886",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "58": {
+  "srg": true,
+  "canon": "cb71866f3a03d7d0be81b2e9885cabd7219317a77ba0a9c71ee1e89efba712a5",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "d1bb3426ad58b47e1c0918306f6aaccc705b612b9cf34fa7ddf9298cfa0e8917",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "59": {
+  "srg": true,
+  "canon": "d1bb3426ad58b47e1c0918306f6aaccc705b612b9cf34fa7ddf9298cfa0e8917",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "cb71866f3a03d7d0be81b2e9885cabd7219317a77ba0a9c71ee1e89efba712a5",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "60": {
+  "srg": true,
+  "canon": "1a676cd723d3d86a42af40defb961f295899f560f71606a16418c42658b9550f",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "c36ccfa93e639bef83a08236fb9fa23201846b82f5699f80d053b0a1af88ecf6",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "61": {
+  "srg": true,
+  "canon": "4490688eee494faf8a327553634b6bf76836c3155856d1ad7cdb88b0f0b5979c",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "b3c76cfbda2721e7b705819b859bdbe14f6ee637177ea0d47dac0cd0810245ad",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "62": {
+  "srg": true,
+  "canon": "04327d67de21e817d892ad816e7b0bcd87577b304f851bd3e70adaad1ec0997d",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "9c75df77c1a22453b445536d9eb3c9e5d68bece2c5c23325c60c19a83665587f",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "63": {
+  "srg": true,
+  "canon": "5dcb822637457244468a7cc3e5b57a4b05301930f7a7bb1e277065e786d176a1",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "4a3cec9cfe9a64a8be1a52c4de28dbf9c19edc10fd5c4f5b4b31c84de4567e2f",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "64": {
+  "srg": true,
+  "canon": "f089a5ad2cdef92a7b323d1e1531c741ad89f8b7149e0185c402e92471704ab1",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "1d0f9ed935d04ae225dcd623300606375c964db7f9c810b98f3a3272fcfac997",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "65": {
+  "srg": true,
+  "canon": "d71f6f985992080495bee942da9f82683273ef7a32d0b50834df804ba92e7e57",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "29e4af2799af9ea7a7d63cb07928cd23a334e54febccbebe3a84e85c625607c7",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "66": {
+  "srg": true,
+  "canon": "371aaf0b474bc797138cb20c57550c7123f030a9d4b3c8634eca6820a7843d02",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "9bae825b49d29c9b0e594043c6d5f6e1ea71dd3ef18f2688a9c1eaa5a70acf06",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "67": {
+  "srg": true,
+  "canon": "ea2422076e58ced39c830f62e44faaa3b886b4b48dd6e94cc5cb6869a0aa0bca",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "f6703f46bc2143a2849343210d5372471eef62bf5ac632f62157592aa1d4e556",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "68": {
+  "srg": true,
+  "canon": "4a3cec9cfe9a64a8be1a52c4de28dbf9c19edc10fd5c4f5b4b31c84de4567e2f",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "5dcb822637457244468a7cc3e5b57a4b05301930f7a7bb1e277065e786d176a1",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 2), (1, 3), (2, 1)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "69": {
+  "srg": true,
+  "canon": "8630e9fdf91bc16198b0f88d34d377174da84efa7dd826771f6a5724da4ef3e4",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "a92b5b6bdc6dc659f8ebb6353e95418bde939b55b285fed0d9c4130aa7a95fbe",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "70": {
+  "srg": true,
+  "canon": "53a4f08b862198c2e2f057778abf58bf35c8010fd0a7806b9cb523dbd8770548",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "1659aca793f310a76b1af44fd30e8d3226405225d7e0e1e2106d769575371786",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "71": {
+  "srg": true,
+  "canon": "02a98c96db763cc753c05b9009d6ddd49e15b6792a524b1005616c95d4bf4e98",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "6d11f668f1ac1f43b7aa63c8f596013b1a4e5316040cf639fa9667dd0f73eddb",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "72": {
+  "srg": true,
+  "canon": "f522883112812e7d427252f180953b89d96522c08cea70ba1a148a6ea21e7cf7",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "cb6a3466a83b83f24b23a8e26a0ee58b4769e8199dbc793a34db925833334f73",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "73": {
+  "srg": true,
+  "canon": "15dd51e745ed8725efc8cd2ff50ba85dd6fc08dc68993c1f83ef7cb974dd9073",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "e2a7cf6ee65727d1ecc4f28231eeb8ddd96fe7e9ab14153a62e5108c93aeb379",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "74": {
+  "srg": true,
+  "canon": "764066e089748c6c810759a1caaac5f8e2458d10151044d4f5a6dcbceeb6f637",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "aa1fa2b89ca3645dcde5faf5b4e9ebaf99e4652e71944f26d82302a4146821ce",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "75": {
+  "srg": true,
+  "canon": "a3c746b17301afe741a163010f734e0a7ab27d659f030e22fd2711cddb009a8e",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "db6f905c000246daa93eeb4d1dc4dd970a454b6872eab5d3f970270140c1ae30",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-2, 2), (1, 2)))": 3,
+   "(36, False, ((-1, 6), (1, 4)))": 6,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "76": {
+  "srg": true,
+  "canon": "9fa2229f6822a9c269288dcc5e719e5e2027bc3210fcde189c9497a973cb3c31",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "cf27032050c73c87370d3cf565be9818e1266a633bf9eca0c4886dfe80e397ba",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "77": {
+  "srg": true,
+  "canon": "ccd34ff7d934c8a649df8feb1d72a40f448ab79baa6168f7751bf5fe8853a6b9",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "932917a756f64da5eb9f511109bcc9bc44f8157a9207b3b7c5ab2eca065a1566",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 2), (1, 3), (2, 1)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "78": {
+  "srg": true,
+  "canon": "da1b4e6f5ba93e72be8f3928320292e292cb908417475aaf06cdbc86487caf6e",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "36867061e5e2965c2483fcaf3ac4182fac6d2dd26435dabe300b69d92b6cdbdf",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 6,
+   "(36, False, ((-2, 2), (1, 2)))": 3,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "79": {
+  "srg": true,
+  "canon": "5c90879d113cdc49479ad34b1dc9800a27edfc55534b6891c3206de9dff43d52",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "995b23a82b8fa52eaf28f994fa315f25785d220d97e6ae4d796e9378cb71803c",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-1, 6), (1, 4)))": 9,
+   "(27, True, ((-1, 2), (1, 3), (2, 1)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ },
+ "80": {
+  "srg": true,
+  "canon": "b3480ac4222bf33d973b5ed45f3f8e0b61634a6b240f1396126513c0650c41d9",
+  "g6_iso": true,
+  "aut": 15552,
+  "dual_canon": "fcfe6e5b7b139e981461b04d648642fc3538c75d96a06a179addddb444e64290",
+  "U0_cogrid": true,
+  "S1_grid": true,
+  "ring_types": {
+   "(36, False, ((-2, 2), (1, 2)))": 3,
+   "(36, False, ((-1, 6), (1, 4)))": 6,
+   "(27, True, ((-1, 3), (1, 6)))": 6
+  },
+  "T0_vals": {
+   "5": 32,
+   "-4": 48
+  },
+  "T0_four_planes": 2,
+  "stab_mult": 2
+ }
+}

@@ -1,0 +1,7 @@
+Table 6 as printed equals nl14_sigma.json: True
+IX.1: |U0| = 6, complement of U0 is a grid: True, U0 union of sigma-orbits: True;  |S1| = 9, S1 is a grid: True
+   ring types (size, 0 in T, nonzero c_d with multiplicities): {(36, False, ((-1, 6), (1, 4))): 9, (27, True, ((-1, 3), (1, 6))): 6}
+   |T0| = 32, character sums {5: 32, -4: 48}; partitions of T0 into four planes: 2
+IX.2: |U0| = 6, complement of U0 is a grid: True, U0 union of sigma-orbits: False;  |S1| = 9, S1 is a grid: True
+   ring types (size, 0 in T, nonzero c_d with multiplicities): {(36, False, ((-1, 6), (1, 4))): 9, (27, True, ((-1, 2), (1, 3), (2, 1))): 6}
+   |T0| = 32, character sums {5: 32, -4: 48}; partitions of T0 into four planes: 2

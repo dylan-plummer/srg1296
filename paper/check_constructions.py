@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check Constructions 4.1-4.6 of the paper exactly as printed (plain Python 3, no packages).
+"""Check Constructions 3.1-3.8 of the paper (comments below for 3.1-3.7 use the older numbering 4.1-4.7) exactly as printed (plain Python 3, no packages).
 Builds the eight Cayley graphs on F_16 x F_81 (Constructions 4.5, 4.6: on F_2^4 x F_3^4) from the printed data and verifies, for every vertex pair,
 the strongly regular parameters. Runtime: a few minutes."""
 
@@ -93,6 +93,37 @@ T46 = [("0110", False, "0001 0010 0011 0101 0102 0110 0111 0120 0122"),
        ("0100", True, "0010 0100 0110 0120 1002 1020 1022 1111 1112 1121 1200 1201 1210"),
        ("0101", True, "0001 0101 0110 0112 1000 1011 1021 1101 1102 1122 1200 1202 1210")]
 
+# Construction 4.7 (Table 6, graph IX, NL14(36)), same coordinates and the same sigma as Construction 4.5
+T47_0 = "0100 0112 0120 0122 1000 1002 1011 1012 1100 1102 1120 1121 1200 1202 1210 1222"
+T47 = [("0101", False, "0010 0101 0102 0111 0112 0121 1002 1011 1012 1020 1022 1100 1112 1200 1201 1210 1220 1222"),
+       ("0110", False, "0100 0110 0111 0112 0120 0121 1000 1001 1002 1011 1021 1022 1101 1111 1120 1202 1220 1221"),
+       ("0111", False, "0001 0012 0111 0112 0120 0122 1012 1020 1021 1022 1102 1111 1112 1122 1202 1210 1212 1222"),
+       ("0001", True, "0001 0010 0102 0121 1010 1020 1101 1102 1112 1120 1121 1221 1222"),
+       ("0100", True, "0001 0101 0102 0110 0111 0112 0122 1010 1020 1022 1102 1120 1122")]
+
+# Construction 3.8 (Table 7, graph X, NL15(36)), same coordinates as Construction 4.5; pi = (A2, A3) of order 3:
+#   A2(b0,b1,b2,b3) = (b1, b0+b1, b2, b3),  A3(v0,v1,v2,v3) = (v1-v0, -v0, v1+v2-v0, v3-v1)
+T38_0 = "0001 0010 0012 0100 0101 0102 0111 0120 0121 1000 1002 1010 1011 1012 1020 1100 1101 1102 1110 1111 1120"
+T38 = [("0100", False, "0001 0012 0101 0110 0112 0121 1020 1101 1102 1111 1120 1200 1201 1210 1211 1212 1220 1221"),
+       ("0101", False, "0001 0011 0012 0112 0120 0122 1000 1001 1002 1010 1011 1020 1101 1110 1121 1200 1211 1212"),
+       ("0110", False, "0010 0011 0100 0102 0110 0120 1000 1002 1010 1012 1100 1101 1102 1120 1200 1202 1211 1212"),
+       ("0111", False, "0010 0011 0102 0111 0121 0122 1001 1010 1011 1020 1110 1111 1120 1121 1201 1212 1220 1222"),
+       ("0001", True, "0001 0010 0011 0012 0100 0101 0102 1010 1011 1012 1100 1101 1102"),
+       ("0010", True, "0011 0100 0112 0121 1000 1012 1021 1101 1110 1122 1202 1210 1221"),
+       ("0011", True, "0011 0101 0112 0120 1002 1010 1021 1100 1111 1122 1200 1211 1222")]
+def con38():
+    vec = lambda w: tuple(int(ch) for ch in w)
+    pm = lambda P: {vec(w) for w in P.split()} | {tuple((-x) % 3 for x in vec(w)) for w in P.split()}
+    A2 = lambda b: (b[1], (b[0] + b[1]) % 2, b[2], b[3])
+    A3 = lambda v: ((v[1] - v[0]) % 3, (-v[0]) % 3, (v[1] + v[2] - v[0]) % 3, (v[3] - v[1]) % 3)
+    D = {((0, 0, 0, 0), t) for t in pm(T38_0)}
+    for lab, z, P in T38:
+        b, T = vec(lab), pm(P) | ({(0, 0, 0, 0)} if z else set())
+        for _ in range(3):
+            D |= {(b, t) for t in T}; b = A2(b); T = {A3(t) for t in T}
+    pi = lambda x: (A2(x[0]), A3(x[1]))
+    return D, {pi(d) for d in D} == D
+
 F2 = [tuple((t >> s) & 1 for s in range(4)) for t in range(16)]
 F3 = [tuple((t // 3 ** s) % 3 for s in range(4)) for t in range(81)]
 V = [(a, b) for a in F2 for b in F3]
@@ -118,4 +149,11 @@ ok3 = check(D3, 595, 274, 272)
 ok4 = [check(con44(*T44[k]), k, lam, mu) for k, lam, mu in ((525, 216, 210), (490, 190, 182), (455, 166, 156))]
 ok5 = check(con45(), 420, 144, 132)
 ok6 = check(con45(T46_0, T46), 385, 124, 110)
-raise SystemExit(0 if ok1 and ok2 and ok3 and all(ok4) and ok5 and ok6 else 1)
+D7 = con45(T47_0, T47)
+tau = lambda x: ((x[0][3], x[0][2], x[0][1], x[0][0]), ((-x[1][1]) % 3, x[1][0], x[1][3], (-x[1][2]) % 3))
+print("Construction 4.7 invariant under tau:", {tau(d) for d in D7} == D7)
+ok7 = check(D7, 518, 202, 210) and {tau(d) for d in D7} == D7
+D8, inv8 = con38()
+print("Construction 3.8 invariant under pi:", inv8)
+ok8 = check(D8, 555, 234, 240) and inv8
+raise SystemExit(0 if ok1 and ok2 and ok3 and all(ok4) and ok5 and ok6 and ok7 and ok8 else 1)

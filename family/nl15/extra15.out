@@ -1,0 +1,7 @@
+class1: values [-21, 15]; |U0| = 3 plane-minus-0: True; |S1| = 12 complement of a plane: True
+class2: values [-21, 15]; |U0| = 3 plane-minus-0: True; |S1| = 12 complement of a plane: True
+GAP-index PDS for class 1 srg: True  iso to class graph: True
+GAP-index PDS for class 2 srg: True  iso to class graph: True
+class1 omega = 18
+class2 omega = 12
+

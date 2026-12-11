@@ -18,12 +18,14 @@ m = 18, 19 from graph I.6 plus two or three free subgroups (Lemma 5.2); m ≥ 20
 | (1296, 490, 190, 182) | LS₁₄(36) | open ("OA(36,14)?") | 2 (V.1, V.2) | 12960 each | 18, 12 |
 | (1296, 525, 216, 210) | LS₁₅(36) | open ("OA(36,15)?") | 2 (IV.1, IV.2) | 12960 each | 12 |
 | (1296, 560, 244, 240) | LS₁₆(36) | open ("OA(36,16)?") | 14 (I.1–I.14) | 103680, 51840 (×3), 25920 (×3), 20736 (×7) | 12–15 |
+| (1296, 518, 202, 210) | NL₁₄(36) | open (Brouwer's table, checked 11 December 2026) | 80 (IX.1–IX.80), the complete ⟨σ, τ⟩ model; also Cayley graphs of three non-abelian groups | 15552 each | 12 (70 graphs), 13 (7), 18 (3) |
+| (1296, 555, 234, 240) | NL₁₅(36) | open (Brouwer's table, checked 11 December 2026) | 2 (X.1, X.2), a dual pair | 7776 each | 18, 12 |
 | (1296, 592, 268, 272) | NL₁₆(36) | open | 7 (II.1–II.7) | 20736 each | 12 or 13 |
 | (1296, 595, 274, 272) | LS₁₇(36) | realized independently by Kovaľ, by graphs that are not vertex-transitive | 4 (III.1–III.4) | 20736 each | 24 |
 
 Their complements are also realized.
 
-- All 35 graphs are vertex-transitive Cayley graphs, so their connection sets are abelian partial difference sets.
+- All 117 graphs are vertex-transitive Cayley graphs, so their connection sets are abelian partial difference sets.
 - None of the Latin-square-type graphs is the graph of an orthogonal array. VII.2 and VII.3 contain one spread of
   Delsarte cliques, but some of their edges lie in no 36-clique.
 - Counts are lower bounds; the searches are not exhaustive.
@@ -42,7 +44,7 @@ Their complements are also realized.
 
 **Shared structure** (Section 5 of the paper, `family/`):
 - a forced binary skeleton (planes, ovoids, grids in PG(3,2), by m mod 8);
-- a local alphabet of nine ring-set types for all 35 graphs;
+- a local alphabet of nine ring-set types for all 117 graphs;
 - two symmetry types: order 5 for m = 13–16, order 3 for m = 11, 12;
 - links by duality and by spreads, e.g. LS₁₁ + one spread = LS₁₂.
 
@@ -64,11 +66,19 @@ For graphs I–VI, D is a union of orbits of a small group of field multiplicati
 - Graphs II.1 and III.1, srg(1296, 592, 268, 272) and srg(1296, 595, 274, 272): D is invariant under the 4th roots
   of unity (a, b) ↦ (a, β²⁰b) and the Frobenius map (a, b) ↦ (a², b³).
 
-- Graphs IV.1, V.1, VI.1 (k = 525, 490, 455): D is invariant under ρ = (α¹², β¹⁶), of order 5, and −1 (Construction 4.4).
-- Graphs VII.1 (k = 420) and VIII.1 (k = 385): D is invariant under (α⁵a, u(b)), u unipotent of order 3 (not a field multiplication) (Constructions 4.5, 4.6). VII.2, VII.3 are D(VIII.1) ∪ U* and D(VIII.2) ∪ U* for a free subgroup U of order 36.
-- The duals I.11–I.14, II.5–II.7, IV.2, V.2 and VIII.2 are the sets D* of Proposition 2.5.
+- Graphs IV.1, V.1, VI.1 (k = 525, 490, 455): D is invariant under ρ = (α¹², β¹⁶), of order 5, and −1 (Construction 3.4).
+- Graphs VII.1 (k = 420) and VIII.1 (k = 385): D is invariant under (α⁵a, u(b)), u unipotent of order 3 (not a field multiplication) (Constructions 3.5, 3.6). VII.2, VII.3 are D(VIII.1) ∪ U* and D(VIII.2) ∪ U* for a free subgroup U of order 36.
+- Graph IX.1, srg(1296, 518, 202, 210) = NL₁₄(36) (added 11 December 2026): in the coordinates of VII, D is invariant under
+  σ = (α⁵-type M₂, unipotent M₃), under τ: (b₀,b₁,b₂,b₃) ↦ (b₃,b₂,b₁,b₀), (v₀,v₁,v₂,v₃) ↦ (−v₁,v₀,v₃,−v₂), and −1;
+  ⟨σ, τ⟩ ≅ C₃ ⋊ C₄ is its full stabilizer in Aut(G) (Construction 3.7). Its zero ring is an LS₄(9) set (four planes of F₈₁).
+- The duals I.11–I.14, II.5–II.7, IV.2, V.2, VIII.2 and IX.2 are the sets D* of Proposition 2.5.
+- Graphs IX.1–IX.80 (Proposition 4.5, [`family/nl14/census/`](family/nl14/census/)) are all NL₁₄(36) graphs in the model ⟨σ, τ⟩:
+  34,560 PDSs in 80 normalizer orbits, forming 40 dual pairs, all with \|Aut\| = 15552. Each is also a Cayley graph of
+  SmallGroup(1296, 3608), (1296, 3321) and (1296, 3061), which are non-abelian (1,040 PDSs in four groups, all verified).
+- Graphs X.1, X.2, srg(1296, 555, 234, 240) = NL₁₅(36) (Construction 3.8, [`family/nl15/`](family/nl15/)): D is invariant
+  under π = (A₂, A₃) of order 3, whose binary part fixes a plane, and under −1. ⟨π, −1⟩ ≅ C₆ is the full stabilizer in Aut(G).
 
-The paper prints the connection sets of I.1, II.1, III.1, IV.1, V.1, VI.1, VII.1 and VIII.1 (Constructions 4.1–4.6).
+The paper prints the connection sets of I.1, II.1, III.1, IV.1, V.1, VI.1, VII.1, VIII.1, IX.1 and X.1 (Constructions 3.1–3.8).
 Every connection set is in `connsets/*.txt` as discrete-log pairs: a line "i j" means (αⁱ, βʲ), and "-" stands for 0.
 
 Structure (Section 6 of the paper; the fiber structure and the order-five family are in Sections 2.3 and 5 and in `family/`):
@@ -85,12 +95,12 @@ Structure (Section 6 of the paper; the fiber structure and the order-five family
 
 | path | content |
 |---|---|
-| `connsets/` | one connection set per isomorphism class (35 files: I.1–I.14, II.1–II.7, III.1–III.4, IV.1–IV.2, V.1–V.2, VI.1, VII.1–VII.3, VIII.1–VIII.2) |
-| `graphs/` | the 35 graphs in graph6 format, built by `build_from_logs.py` |
+| `connsets/` | one connection set per isomorphism class (117 files: I.1–I.14, II.1–II.7, III.1–III.4, IV.1–IV.2, V.1–V.2, VI.1, VII.1–VII.3, VIII.1–VIII.2, IX.1–IX.80, X.1–X.2) |
+| `graphs/` | the 117 graphs in graph6 format, built by `build_from_logs.py` |
 | `srg1296_*_classes.g6` | the same graphs collected per parameter set; line n is class n |
 | `build_from_logs.py` | standalone builder and exhaustive verifier for any file in `connsets/` (plain Python 3, no packages) |
 | `paper/` | LaTeX source (`srg1296.tex`, `refs.bib`), compiled PDF, figures |
-| `paper/check_constructions.py` | rebuilds Constructions 4.1–4.6 exactly as printed and verifies them (plain Python 3; output in `check_constructions.out`) |
+| `paper/check_constructions.py` | rebuilds Constructions 3.1–3.8 exactly as printed and verifies them (plain Python 3; output in `check_constructions.out`) |
 | `paper/make_figures.py` | regenerates `paper/figures/rings.pdf` (Figure 3) from `connsets/` (numpy, matplotlib) |
 | `paper/make_fig_orthogonality.py` | regenerates `paper/figures/orthogonality.pdf` (Figure 4(b)) from `paper/checks/spread_lattice.json` |
 | `paper/make_fig_family.py` | regenerates `paper/figures/zero_rings.pdf` (Figure 1: the zero ring for m = 11, …, 17) from `connsets/` (numpy, matplotlib) |
@@ -105,13 +115,13 @@ Structure (Section 6 of the paper; the fiber structure and the order-five family
 
 ```sh
 python3 build_from_logs.py connsets/srg1296_592_268_272_class1.txt out.g6   # any connection set: VERIFIED
-python3 paper/check_constructions.py                                       # Constructions 4.1-4.6 as printed
+python3 paper/check_constructions.py                                       # Constructions 3.1-3.8 as printed
 ./verify_all.sh                                                            # everything in CHECKS.md
 ```
 
 Both programs use plain Python 3 with no packages and no code shared with the search. They build Cay(G, D) with
 their own arithmetic in F₁₆ and F₈₁, then check D = −D, 0 ∉ D, the degree, and the common-neighbor count for all
-839,160 vertex pairs. All 35 graphs were also checked with Kovaľ's independent verifier (`verify_srg.py` in the
+839,160 vertex pairs. All 117 graphs were also checked with Kovaľ's independent verifier (`verify_srg.py` in the
 data of his paper *New strongly regular graphs on open parameter sets of Brouwer's table*,
 doi:10.5281/zenodo.23210829). Isomorphism classes and automorphism groups were computed with nauty (pynauty) and
 bliss (igraph). Graphs IV.1–VIII.1 were also verified in their original (Z/6)⁴ coordinates (`family/fibre_join_as_run/`).
@@ -119,6 +129,13 @@ bliss (igraph). Graphs IV.1–VIII.1 were also verified in their original (Z/6)�
 The scripts in `paper/checks/` need numpy; `clique_numbers.py` also needs python-igraph.
 
 ## How the graphs were found
+
+Graphs X.1 and X.2 were found by a search that matches π-invariant triples of 27-rings in D and in D* (see the paper,
+Section 3.2, and `family/nl15/`).
+
+Graph IX.1 was found by an exact CP-SAT search over orbit models of small subgroups K ≤ Aut(G) = GL₄(F₂) × GL₄(F₃)
+(cyclic subgroups extended by an element of their normalizer); here K ≅ C₃ ⋊ C₄, 112 orbits, solved in 84 s. It was
+found in SmallGroup(1296, 3609) coordinates and moved to the coordinates of Construction 3.5 by conjugating K.
 
 Graphs IV–VIII were found by the fiber decomposition of Section 3.4 (`family/fibre_join_as_run/`); the duals by
 Proposition 2.5. The graphs I–III were found by an exact CP-SAT search for partial difference sets in products of finite fields that are

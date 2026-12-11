@@ -1,0 +1,16 @@
+rebuilt from printed data; srg identity: True
+character values: Counter({14: 777, -22: 518})
+|D*| = 518
+D* srg: True
+|Aut| = 15552  |Aut(dual)| = 15552
+Cay(D) iso Cay(D*): False
+U0: ['0001', '0010', '0011', '0100', '1000', '1100']
+|S1| = 9 ['0101', '0110', '0111', '1001', '1010', '1011', '1101', '1110', '1111']
+complement of U0 is a zero set of a quadratic form: True
+U0 is a zero set: False ; S1 complement zero set: False ; S1 zero set: True
+ring types: Counter({(36, False, ((-1, 6), (1, 4))): 9, (27, True, ((-1, 3), (1, 6))): 6})
+zero ring char values: Counter({-4: 48, 5: 32})
+order-9 subgroups in T0: 8 ; partitions of T0 into 4 of them: 2
+clique number: 12
+
+[exited with code 0]

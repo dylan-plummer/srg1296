@@ -1,0 +1,15 @@
+{
+  "original": {
+    "aut_order": 7776,
+    "edge_pairs": 359640,
+    "nonedge_pairs": 479520,
+    "sha256": "b43b3f0e458e76b4958f1573a2e8ccfa0330ae10883b67bae7de56c1f1033115"
+  },
+  "dual": {
+    "aut_order": 7776,
+    "edge_pairs": 359640,
+    "nonedge_pairs": 479520,
+    "sha256": "242c46e8d4732d287ef46a9d4ef90bba9fb224b129fee4cac9e8c497ed6b9388"
+  },
+  "isomorphic": false
+}

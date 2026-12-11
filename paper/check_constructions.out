@@ -6,3 +6,7 @@ srg(1296,490,190,182): VERIFIED
 srg(1296,455,166,156): VERIFIED
 srg(1296,420,144,132): VERIFIED
 srg(1296,385,124,110): VERIFIED
+Construction 4.7 invariant under tau: True
+srg(1296,518,202,210): VERIFIED
+Construction 3.8 invariant under pi: True
+srg(1296,555,234,240): VERIFIED

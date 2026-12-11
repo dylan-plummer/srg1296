@@ -1,0 +1,18 @@
+C := List(SplitString(StringFile("coords.txt"),"\n"), l -> List(SplitString(l," "),Int));; C := Filtered(C, l->Length(l)=8);;
+D := List(Filtered(SplitString(StringFile("D.txt")," \n"), s->s<>""), Int);;
+pts := List(C, c -> [c{[1..4]}*Z(2)^0, c{[5..8]}*Z(3)^0]);;
+Dp := Set(pts{D+1});;
+act := function(p, g) return [p[1]*g[1], p[2]*g[2]]; end;;
+G2 := GL(4,2);; G3 := GL(4,3);;
+DP := DirectProduct(G2,G3);;
+e1 := Embedding(DP,1);; e2 := Embedding(DP,2);; p1 := Projection(DP,1);; p2 := Projection(DP,2);;
+actDP := function(p, g) return [p[1]*Image(p1,g), p[2]*Image(p2,g)]; end;;
+hom := ActionHomomorphism(DP, pts, actDP);;
+P := Image(hom);; Print("perm deg ", NrMovedPoints(P), " order ", Size(P), "\n");
+Dset := Set(List(Dp, x -> Position(pts, x)));;
+St := Stabilizer(P, Dset, OnSets);; Print("stab order ", Size(St), " ", StructureDescription(St), "\n");
+gens := List(GeneratorsOfGroup(St), g -> PreImagesRepresentative(hom, g));;
+for g in gens do Print(Image(p1,g), "\n", Image(p2,g), "\n order ", Order(g), "\n"); od;
+SaveSt := List(Elements(St), g -> PreImagesRepresentative(hom,g));;
+for g in SaveSt do Print("elt order ", Order(g), " o2=", Order(Image(p1,g)), " o3=", Order(Image(p2,g)), " fix2=", Size(Filtered(Elements(GF(2)^4), v->v*Image(p1,g)=v)), " fix3=", Size(Filtered(Elements(GF(3)^4), v->v*Image(p2,g)=v)), "\n"); od;
+QUIT;

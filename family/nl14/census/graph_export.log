@@ -1,0 +1,4 @@
+linear normalizer 5184 distinct permutations on its orbit variables 432
+linear orbits 80 labelled connection sets 34560 orbit sizes Counter({432: 80})
+duality fixed 0 unordered nontrivial pairs 40
+distinct triangle histograms 80 automorphism orders Counter({15552: 80})

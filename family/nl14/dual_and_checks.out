@@ -1,0 +1,8 @@
+D** == D: True
+bliss: IX.1 iso IX.2: False
+nauty |Aut|: 15552.0 15552.0  iso: False
+IX.1 omega = 12
+IX.2 omega = 12
+dual |T0| = 32  dual U0 size: 6
+tau sigma tau^-1 == sigma^-1: True
+

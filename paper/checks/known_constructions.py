@@ -2,7 +2,7 @@
 """Checks against known constructions (plain Python 3 + numpy).
 1. Multiplicative stabilizer in F16* x F81* (and with Galois maps) of every connection set in ../../connsets.
 2. Fernandez-Alcober-Kwashira-Martinez standard cyclotomy of order e | gcd(15,80) = 5 on F16 x F81:
-   every union of orbits of size 560 or 592 is tested for being a PDS with our parameters."""
+   every union of orbits of size 560, 592, 518 or 555 is tested for being a PDS with our parameters."""
 import os, glob, itertools, cmath
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -57,7 +57,7 @@ def char_values(D):
             vals.add(round(z.real, 6))
             if len(vals) > 2: return vals
     return vals
-targets = {560: (20, -16), 592: (16, -20)}
+targets = {560: (20, -16), 592: (16, -20), 518: (14, -22), 555: (15, -21)}
 tested = 0; found = 0
 for ap in (1,):                      # scaling (a', b') by a unit gives the same H; fix a' = 1
     for bp in range(1, 5):
@@ -70,4 +70,4 @@ for ap in (1,):                      # scaling (a', b') by a unit gives the same
                 tested += 1
                 vals = char_values(D)
                 if vals == set(map(float, targets[len(D)])): found += 1; print("   PDS!", bp, mask)
-print(f"   unions of orbits of size 560 or 592 tested: {tested}; PDS with our parameters among them: {found}")
+print(f"   unions of orbits of size 560, 592, 518 or 555 tested: {tested}; PDS with our parameters among them: {found}")

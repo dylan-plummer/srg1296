@@ -1,4 +1,4 @@
-\begin{thebibliography}{20}
+\begin{thebibliography}{22}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -25,7 +25,7 @@ Andrew~C. Brady.
 Andries~E. Brouwer.
 \newblock Parameters of strongly regular graphs.
 \newblock \url{https://aeb.win.tue.nl/graphs/srg/srgtab.html}, 2026.
-\newblock Online table; accessed 12 October 2026.
+\newblock Online table; accessed 12 October and 11 December 2026.
 
 \bibitem[Brouwer and Haemers(1992)]{BrouwerHaemers1992}
 Andries~E. Brouwer and Willem~H. Haemers.
@@ -51,6 +51,11 @@ Gustavo~A. Fern{\'a}ndez-Alcober, Rugare Kwashira, and Luis Mart{\'\i}nez.
 \newblock \emph{European J. Combin.}, 31:\penalty0 1520--1538, 2010.
 \newblock \doi{10.1016/j.ejc.2009.08.005}.
 
+\bibitem[Golubyatnikov(2026)]{Golubyatnikov2026}
+Mikhail~P. Golubyatnikov.
+\newblock Strongly regular graphs on 1296 vertices and two infinite families.
+\newblock arXiv:2611.39547, 2026.
+
 \bibitem[Haemers and Tonchev(1996)]{HaemersTonchev1996}
 Willem~H. Haemers and Vladimir~D. Tonchev.
 \newblock Spreads in strongly regular graphs.
@@ -75,6 +80,12 @@ Anton Kova{\v{l}}.
   table.
 \newblock Preprint, October 2026{\natexlab{b}}.
 \newblock URL \url{https://doi.org/10.5281/zenodo.23210829}.
+
+\bibitem[Kova{\v{l}} and Plummer(2026)]{KovalPlummerNL13}
+Anton Kova{\v{l}} and Dylan Plummer.
+\newblock New strongly regular graphs of negative {L}atin square type
+  {$\mathrm{NL}_{13}(36)$}.
+\newblock \url{https://doi.org/10.5281/zenodo.24760712}, 2026.
 
 \bibitem[Leung et~al.(2025)Leung, Momihara, and Xiang]{LMX2025}
 Ka~Hin Leung, Koji Momihara, and Qing Xiang.
